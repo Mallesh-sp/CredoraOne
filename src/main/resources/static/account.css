@@ -1,0 +1,50 @@
+body.locked #workspace,body.locked aside,body.locked #veil,body:not(.locked) #gate,body.recruiting #gate{display:none}
+#gate{width:min(1100px,90%);margin:auto;display:grid;min-height:100vh;grid-template-columns:1.15fr 1fr;align-items:center;gap:7%;padding:38px 0}
+body.locked{background:radial-gradient(ellipse at 28% 58%,#281659,transparent 48%),#090a14}
+.pitch h1{font-size:clamp(40px,4.5vw,68px);margin:26px 0 15px}.pitch p{max-width:430px;font-size:18px}
+#gateArt{width:78%;margin:auto}#gateArt svg{display:block}
+#accessForm,#signupFields,#hiring,#candidateRows{display:grid;gap:17px}
+#accessForm{padding:clamp(20px,3vw,38px);border-radius:24px;border:1px solid #38304e;background:#141321;box-shadow:0 24px 60px #05031560}
+#accessForm .tabs{margin:0}#accessForm input,#accessForm select{padding:11px 14px}
+#accessForm .primary{height:48px;font-size:16px}#accessForm small{line-height:1.45}#authError:empty{display:none}#authError{color:#ffac8d}
+#hiring{width:min(960px,92%);margin:auto;padding:15px 0 65px;gap:26px}
+#hiring .row{flex-wrap:wrap}#candidateQuery{flex:1;min-width:190px}
+#candidateRows article{display:grid;gap:14px}.consent{display:flex;align-items:flex-start;line-height:1.5}.consent input{width:auto;margin-top:6px}
+#hiring h2,#candidateRows b{overflow-wrap:anywhere}
+@media(max-width:780px){#gate{grid-template-columns:1fr;gap:19px;padding:20px 0;align-content:center}.pitch h1,.pitch p,#gateArt{display:none}.pitch .brand{height:auto}#hiring .brand{height:50px}}
+#gateArt .school{position:static;width:100%;max-height:320px}
+#hiring{width:min(1100px,93%);padding-top:24px}
+#hiring[hidden]{display:none}
+#hiring a.outline{display:inline-flex;align-items:center;justify-content:center}
+.talentHead,.talentLine,.talentFilters,.skillChips{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.talentHead{justify-content:space-between;padding:28px 0 5px}
+.talentHead h1{font-size:clamp(32px,5vw,52px);letter-spacing:-.045em;margin:8px 0}
+.talentHead small{letter-spacing:.18em;color:#bdabff}
+#hiring p{margin:5px 0;color:#bcbacf}
+#talentStats,#candidateRows{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+#talentStats>div,#candidateRows article{border:1px solid #38354c;border-radius:20px;padding:21px;background:linear-gradient(125deg,#1d1a31,#121220);min-width:0}
+#talentStats>div:first-child{background:linear-gradient(120deg,#5e38cc,#46218a)}
+#talentStats strong{font-size:34px;display:block;margin-top:8px}
+#talentStats small{color:#dedaf3}
+#candidateRows{grid-template-columns:repeat(2,minmax(0,1fr))}
+#candidateRows .emptyList{grid-column:1/-1;text-align:center;padding:44px 20px}
+#candidateRows article{align-content:space-between}
+#candidateRows h3,.talentHead p{overflow-wrap:anywhere;margin:0}
+.talentName{flex:1;min-width:95px}
+.monogram{background:#34235f;color:#d5bdff;width:46px;height:46px;display:grid;place-items:center;border-radius:15px;font-size:23px;font-weight:bold}
+.reviewStage,.skillChips span{padding:6px 11px;border-radius:9px;font-size:14px;background:#28253d;color:#d9d3fb}
+.reviewStage{color:#69e9bd;background:#123734}
+.skillChips{gap:6px;color:#aaa6bd}
+.talentFilters{margin:20px 0 10px}
+.talentFilters select{width:auto;max-width:100%}
+#matches{margin:18px 0}
+#onlySaved[aria-pressed=true]{background:#48317e}
+.skillResult{margin-bottom:17px}
+.skillResult .bar{margin:8px 0}
+#reviewNotes{width:100%;min-height:110px}
+@media(max-width:730px){#talentStats{grid-template-columns:1fr 1fr}#candidateRows{grid-template-columns:1fr}.talentFilters select{flex:1}.talentFilters #candidateQuery{flex-basis:100%}#hiring .brand{height:auto}.talentHead{padding-top:8px}#talentStats>div{padding:15px}}
+
+footer.row{flex-wrap:wrap;gap:16px}
+#hiring footer.row{width:100%;margin-top:10px}
+footer .developerDocs{color:#c9baff;white-space:nowrap}
+footer .developerDocs:hover,footer .developerDocs:focus-visible{text-decoration:underline;text-underline-offset:4px;color:white}

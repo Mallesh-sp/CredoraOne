@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Verify a certificate | Credora</title>
+<link rel="stylesheet" href="credentials.css"><script defer src="verify.js"></script>
+</head><body class="verify">
+<main><header><a href="/">◆ Credora</a> / Certificate verification</header>
+<article>
+<div id="state" role="status">Checking record…</div>
+<div id="record" hidden>
+<h1 id="name"></h1>
+<p>Certificate of assessment completion</p>
+<small>Verification code</small><br><code id="serial"></code><p id="issued"></p>
+<div id="scores"></div>
+<p>These scores reflect unproctored practice. Credora checks the issued record. Identity and independent work are unverified.</p>
+<section><h2>Check the original PDF</h2>
+<p>A copied QR can lead to a real record. Compare your PDF with the issued file here. Your file stays on this device.</p>
+<label>Choose PDF<input id="file" type="file" accept=".pdf,application/pdf"></label>
+<p id="match" role="status"></p></section>
+</div>
+<form id="lookup"><label>Verification code or link<input required id="address" maxlength="512" spellcheck="false" autocomplete="off" placeholder="Enter CR-… or paste the verification link"></label><button>Verify certificate</button></form>
+</article></main></body></html>

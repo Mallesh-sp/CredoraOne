@@ -1,0 +1,6410 @@
+[
+ [
+  [
+   "false",
+   "true",
+   "Compile error"
+  ],
+  [
+   "<"
+  ],
+  [
+   "this",
+   "implements",
+   "abstract",
+   "extends"
+  ],
+  [
+   "final",
+   "private",
+   "finally",
+   "throws"
+  ],
+  [
+   "implements",
+   "extends",
+   "finally",
+   "final"
+  ],
+  [
+   "extends",
+   "static",
+   "super",
+   "final"
+  ],
+  [
+   "ArrayList",
+   "HashSet",
+   "StringBuilder",
+   "PriorityQueue"
+  ],
+  [
+   "super",
+   "abstract",
+   "this",
+   "throws"
+  ],
+  [
+   "private",
+   "throws",
+   "this",
+   "throw"
+  ],
+  [
+   "static",
+   "throws",
+   "super",
+   "throw"
+  ],
+  [
+   "record",
+   "CompletableFuture.thenCompose",
+   "try-with-resources",
+   "CopyOnWriteArrayList"
+  ],
+  [
+   "sealed",
+   "CompletableFuture.thenCompose",
+   "Comparator",
+   "CountDownLatch"
+  ],
+  [
+   "Comparable",
+   "CyclicBarrier",
+   "record",
+   "Comparator"
+  ],
+  [
+   "Comparator",
+   "CopyOnWriteArrayList",
+   "record",
+   "Stream.filter"
+  ],
+  [
+   "Stream.filter",
+   "CountDownLatch",
+   "Comparator",
+   "ForkJoinPool"
+  ],
+  [
+   "AtomicInteger.incrementAndGet()",
+   "volatile int with count++",
+   "count = count + 1"
+  ],
+  [
+   "PriorityQueue",
+   "TreeMap",
+   "Runnable",
+   "ArrayDeque"
+  ],
+  [
+   "Runnable",
+   "StringBuilder",
+   "Optional",
+   "TreeMap"
+  ],
+  [
+   "StringBuilder",
+   "ArrayList",
+   "ArrayDeque",
+   "TreeMap"
+  ],
+  [
+   "LinkedHashMap",
+   "ArrayList",
+   "Optional",
+   "ArrayDeque"
+  ],
+  [
+   "finally",
+   "extends",
+   "abstract",
+   "this"
+  ],
+  [
+   "TreeMap",
+   "ArrayDeque",
+   "HashSet",
+   "Callable"
+  ],
+  [
+   "Optional",
+   "AutoCloseable",
+   "PriorityQueue",
+   "LinkedHashMap"
+  ],
+  [
+   "AutoCloseable",
+   "LinkedHashMap",
+   "Runnable",
+   "StringBuilder"
+  ],
+  [
+   "throw",
+   "private",
+   "static",
+   "final"
+  ],
+  [
+   "ArrayDeque",
+   "ArrayList",
+   "Optional",
+   "StringBuilder"
+  ],
+  [
+   "throws",
+   "this",
+   "finally",
+   "static"
+  ],
+  [
+   "abstract",
+   "throw",
+   "static",
+   "throws"
+  ],
+  [
+   "Callable",
+   "StringBuilder",
+   "Runnable",
+   "Optional"
+  ],
+  [
+   "HashSet",
+   "StringBuilder",
+   "AutoCloseable",
+   "TreeMap"
+  ],
+  [
+   "ConcurrentHashMap.compute",
+   "ForkJoinPool",
+   "BlockingQueue.take",
+   "CopyOnWriteArrayList"
+  ],
+  [
+   "publish a flag without locking",
+   "atomically update one mapping",
+   "permit simultaneous readers but exclusive writes",
+   "reduce contention on a statistics counter"
+  ],
+  [
+   "LongAdder",
+   "ThreadLocal",
+   "CountDownLatch",
+   "BlockingQueue.take"
+  ],
+  [
+   "ThreadLocal",
+   "LongAdder",
+   "CompletableFuture.thenCompose",
+   "BlockingQueue.take"
+  ],
+  [
+   "flatten a dependent async stage",
+   "limit concurrent resource users",
+   "publish a flag without locking",
+   "permit simultaneous readers but exclusive writes"
+  ],
+  [
+   "CountDownLatch",
+   "Semaphore",
+   "LongAdder",
+   "BlockingQueue.take"
+  ],
+  [
+   "CyclicBarrier",
+   "ConcurrentHashMap.compute",
+   "ForkJoinPool",
+   "LongAdder"
+  ],
+  [
+   "limit concurrent resource users",
+   "wait for a fixed number of completions once",
+   "flatten a dependent async stage",
+   "execute recursive tasks using work stealing"
+  ],
+  [
+   "WeakReference",
+   "AtomicReference.compareAndSet",
+   "BlockingQueue.take",
+   "CountDownLatch"
+  ],
+  [
+   "try-with-resources",
+   "volatile",
+   "CyclicBarrier",
+   "ForkJoinPool"
+  ],
+  [
+   "permit simultaneous readers but exclusive writes",
+   "atomically update one mapping",
+   "replace a reference only if unchanged",
+   "wait for a fixed number of completions once"
+  ],
+  [
+   "CopyOnWriteArrayList",
+   "CountDownLatch",
+   "AtomicReference.compareAndSet",
+   "CyclicBarrier"
+  ],
+  [
+   "BlockingQueue.take",
+   "CopyOnWriteArrayList",
+   "ForkJoinPool",
+   "WeakReference"
+  ],
+  [
+   "replace a reference only if unchanged",
+   "permit simultaneous readers but exclusive writes",
+   "refer without preventing collection",
+   "execute recursive tasks using work stealing"
+  ],
+  [
+   "ForkJoinPool",
+   "CopyOnWriteArrayList",
+   "try-with-resources",
+   "AtomicReference.compareAndSet"
+  ]
+ ],
+ [
+  [
+   "[1, 3]",
+   "[1, 3, 5]",
+   "[1, 2, 3, 4]"
+  ],
+  [
+   "len"
+  ],
+  [
+   "break",
+   "with",
+   "except",
+   "lambda"
+  ],
+  [
+   "except",
+   "yield",
+   "nonlocal",
+   "pass"
+  ],
+  [
+   "sorted",
+   "filter",
+   "range",
+   "reversed"
+  ],
+  [
+   "range",
+   "enumerate",
+   "map",
+   "isinstance"
+  ],
+  [
+   "continue",
+   "except",
+   "assert",
+   "nonlocal"
+  ],
+  [
+   "any",
+   "all",
+   "map",
+   "filter"
+  ],
+  [
+   "pass",
+   "lambda",
+   "yield",
+   "except"
+  ],
+  [
+   "enumerate",
+   "any",
+   "range",
+   "sorted"
+  ],
+  [
+   "set",
+   "__slots__",
+   "tuple",
+   "weakref.ref"
+  ],
+  [
+   "dict.get",
+   "functools.wraps",
+   "__enter__",
+   "itertools.islice"
+  ],
+  [
+   "tuple",
+   "yield from",
+   "set",
+   "__exit__"
+  ],
+  [
+   "deque",
+   "weakref.ref",
+   "asyncio.Lock",
+   "__getattr__"
+  ],
+  [
+   "Counter",
+   "__enter__",
+   "asyncio.Lock",
+   "asyncio.gather"
+  ],
+  [
+   "None, then create a list if items is None",
+   "list() as the default",
+   "An empty list as the default"
+  ],
+  [
+   "yield",
+   "break",
+   "except",
+   "raise"
+  ],
+  [
+   "reversed",
+   "range",
+   "map",
+   "sum"
+  ],
+  [
+   "assert",
+   "raise",
+   "break",
+   "yield"
+  ],
+  [
+   "raise",
+   "break",
+   "except",
+   "lambda"
+  ],
+  [
+   "nonlocal",
+   "with",
+   "lambda",
+   "except"
+  ],
+  [
+   "isinstance",
+   "enumerate",
+   "map",
+   "zip"
+  ],
+  [
+   "lambda",
+   "pass",
+   "global",
+   "except"
+  ],
+  [
+   "map",
+   "range",
+   "sorted",
+   "isinstance"
+  ],
+  [
+   "with",
+   "continue",
+   "raise",
+   "yield"
+  ],
+  [
+   "sum",
+   "zip",
+   "any",
+   "filter"
+  ],
+  [
+   "global",
+   "pass",
+   "lambda",
+   "continue"
+  ],
+  [
+   "all",
+   "filter",
+   "reversed",
+   "sorted"
+  ],
+  [
+   "filter",
+   "enumerate",
+   "zip",
+   "map"
+  ],
+  [
+   "zip",
+   "sorted",
+   "any",
+   "all"
+  ],
+  [
+   "yield from",
+   "itertools.islice",
+   "functools.wraps",
+   "__exit__"
+  ],
+  [
+   "turn a generator into a context manager",
+   "execute CPU tasks in separate processes",
+   "collect awaitable results in input order",
+   "serialize access across cooperating coroutines"
+  ],
+  [
+   "__enter__",
+   "contextmanager",
+   "asyncio.Lock",
+   "functools.wraps"
+  ],
+  [
+   "__exit__",
+   "yield from",
+   "asyncio.Lock",
+   "ProcessPoolExecutor"
+  ],
+  [
+   "restrict instance attributes without a default dictionary",
+   "delegate generator operations",
+   "execute CPU tasks in separate processes",
+   "serialize access across cooperating coroutines"
+  ],
+  [
+   "__getattr__",
+   "weakref.ref",
+   "itertools.islice",
+   "asyncio.Lock"
+  ],
+  [
+   "__new__",
+   "lru_cache",
+   "__slots__",
+   "__getattr__"
+  ],
+  [
+   "preserve metadata on a decorator wrapper",
+   "restrict instance attributes without a default dictionary",
+   "produce the value bound by with as",
+   "evict least recently used function results"
+  ],
+  [
+   "asyncio.gather",
+   "yield from",
+   "ProcessPoolExecutor",
+   "__slots__"
+  ],
+  [
+   "asyncio.Lock",
+   "yield from",
+   "__new__",
+   "contextmanager"
+  ],
+  [
+   "execute CPU tasks in separate processes",
+   "delegate generator operations",
+   "serialize access across cooperating coroutines",
+   "evict least recently used function results"
+  ],
+  [
+   "weakref.ref",
+   "deepcopy",
+   "__getattr__",
+   "asyncio.Lock"
+  ],
+  [
+   "deepcopy",
+   "__slots__",
+   "functools.wraps",
+   "lru_cache"
+  ],
+  [
+   "evict least recently used function results",
+   "optionally suppress an exception on context exit",
+   "handle missing attribute reads",
+   "restrict instance attributes without a default dictionary"
+  ],
+  [
+   "itertools.islice",
+   "__exit__",
+   "ProcessPoolExecutor",
+   "deepcopy"
+  ]
+ ],
+ [
+  [
+   "A stable item ID",
+   "A random value",
+   "The current index"
+  ],
+  [
+   "useState"
+  ],
+  [
+   "useRef",
+   "useSyncExternalStore",
+   "useReducer",
+   "useEffect"
+  ],
+  [
+   "useEffect",
+   "useDeferredValue",
+   "useContext",
+   "useSyncExternalStore"
+  ],
+  [
+   "Fragment",
+   "Profiler",
+   "createPortal",
+   "memo"
+  ],
+  [
+   "createContext",
+   "memo",
+   "StrictMode",
+   "createRoot"
+  ],
+  [
+   "useContext",
+   "useMemo",
+   "useTransition",
+   "useDeferredValue"
+  ],
+  [
+   "useId",
+   "useSyncExternalStore",
+   "useMemo",
+   "useContext"
+  ],
+  [
+   "useMemo",
+   "useContext",
+   "useDeferredValue",
+   "useTransition"
+  ],
+  [
+   "createRoot",
+   "Suspense",
+   "hydrateRoot",
+   "cloneElement"
+  ],
+  [
+   "onClick",
+   "renderToPipeableStream",
+   "useDebugValue",
+   "effect cleanup"
+  ],
+  [
+   "children",
+   "onClick",
+   "Error boundary",
+   "startTransition"
+  ],
+  [
+   "className",
+   "useOptimistic",
+   "effect cleanup",
+   "preventDefault"
+  ],
+  [
+   "defaultValue",
+   "useImperativeHandle",
+   "useInsertionEffect",
+   "className"
+  ],
+  [
+   "preventDefault",
+   "className",
+   "startTransition",
+   "Error boundary"
+  ],
+  [
+   "Use setCount(c => c + 1) twice",
+   "Call the same code twice more",
+   "Assign count++ directly"
+  ],
+  [
+   "useDeferredValue",
+   "useTransition",
+   "useCallback",
+   "useReducer"
+  ],
+  [
+   "Suspense",
+   "cloneElement",
+   "Fragment",
+   "createRoot"
+  ],
+  [
+   "Profiler",
+   "cloneElement",
+   "createPortal",
+   "Suspense"
+  ],
+  [
+   "createPortal",
+   "StrictMode",
+   "cloneElement",
+   "Profiler"
+  ],
+  [
+   "useTransition",
+   "useSyncExternalStore",
+   "useEffect",
+   "useContext"
+  ],
+  [
+   "memo",
+   "Fragment",
+   "Profiler",
+   "StrictMode"
+  ],
+  [
+   "useSyncExternalStore",
+   "useRef",
+   "useDeferredValue",
+   "useId"
+  ],
+  [
+   "useCallback",
+   "useEffect",
+   "useDeferredValue",
+   "useLayoutEffect"
+  ],
+  [
+   "useReducer",
+   "useDeferredValue",
+   "useSyncExternalStore",
+   "useId"
+  ],
+  [
+   "hydrateRoot",
+   "memo",
+   "Fragment",
+   "Suspense"
+  ],
+  [
+   "useLayoutEffect",
+   "useSyncExternalStore",
+   "useCallback",
+   "useContext"
+  ],
+  [
+   "StrictMode",
+   "Suspense",
+   "createPortal",
+   "hydrateRoot"
+  ],
+  [
+   "lazy",
+   "hydrateRoot",
+   "createContext",
+   "StrictMode"
+  ],
+  [
+   "cloneElement",
+   "Profiler",
+   "createRoot",
+   "createPortal"
+  ],
+  [
+   "Error boundary",
+   "flushSync",
+   "useEffectEvent",
+   "key change"
+  ],
+  [
+   "customize a handle exposed through a ref",
+   "label a custom hook in DevTools",
+   "inject styles before layout effects",
+   "unsubscribe before resubscribing after dependencies change"
+  ],
+  [
+   "useInsertionEffect",
+   "renderToPipeableStream",
+   "effect cleanup",
+   "startTransition"
+  ],
+  [
+   "useDebugValue",
+   "AbortController",
+   "flushSync",
+   "effect cleanup"
+  ],
+  [
+   "display expected state while a mutation runs",
+   "mark nonurgent updates outside a component without a hook",
+   "derive state from an action result",
+   "force a synchronous DOM update for integration code"
+  ],
+  [
+   "useActionState",
+   "useEffectEvent",
+   "flushSync",
+   "startTransition"
+  ],
+  [
+   "useFormStatus",
+   "useInsertionEffect",
+   "renderToPipeableStream",
+   "functional updater"
+  ],
+  [
+   "force a synchronous DOM update for integration code",
+   "show fallback UI after a descendant render exception",
+   "customize a handle exposed through a ref",
+   "derive state from an action result"
+  ],
+  [
+   "AbortController",
+   "key change",
+   "effect cleanup",
+   "renderToPipeableStream"
+  ],
+  [
+   "functional updater",
+   "useFormStatus",
+   "useDebugValue",
+   "useActionState"
+  ],
+  [
+   "reset local component state by replacing identity",
+   "derive state from an action result",
+   "force a synchronous DOM update for integration code",
+   "derive the next queued state from its predecessor"
+  ],
+  [
+   "effect cleanup",
+   "useDebugValue",
+   "useFormStatus",
+   "AbortController"
+  ],
+  [
+   "renderToPipeableStream",
+   "AbortController",
+   "effect cleanup",
+   "Error boundary"
+  ],
+  [
+   "read current props in nonreactive logic called from an effect",
+   "reset local component state by replacing identity",
+   "read pending status in a child of a form",
+   "derive the next queued state from its predecessor"
+  ],
+  [
+   "startTransition",
+   "Error boundary",
+   "key change",
+   "flushSync"
+  ]
+ ],
+ [
+  [
+   "LEFT JOIN",
+   "INNER JOIN",
+   "CROSS JOIN"
+  ],
+  [
+   "ORDER BY",
+   "CROSS JOIN",
+   "IS NULL",
+   "GROUP BY"
+  ],
+  [
+   "COUNT(*)",
+   "COALESCE(x,y)",
+   "MAX(x)",
+   "DENSE_RANK()"
+  ],
+  [
+   "MAX(x)",
+   "ROW_NUMBER()",
+   "SUM(x)",
+   "LAG(x)"
+  ],
+  [
+   "SUM(x)",
+   "MAX(x)",
+   "MIN(x)",
+   "COALESCE(x,y)"
+  ],
+  [
+   "BETWEEN",
+   "INNER JOIN",
+   "GROUP BY",
+   "LIKE"
+  ],
+  [
+   "WHERE",
+   "UNION ALL",
+   "GROUP BY",
+   "LIKE"
+  ],
+  [
+   "DISTINCT",
+   "INNER JOIN",
+   "EXISTS",
+   "GROUP BY"
+  ],
+  [
+   "MIN(x)",
+   "SUM(x)",
+   "DENSE_RANK()",
+   "COUNT(*)"
+  ],
+  [
+   "UNION ALL",
+   "ORDER BY",
+   "WHERE",
+   "IS NULL"
+  ],
+  [
+   "UPDATE",
+   "INTERSECT",
+   "INSERT",
+   "CUME_DIST"
+  ],
+  [
+   "DELETE",
+   "INTERSECT",
+   "CUME_DIST",
+   "UNION"
+  ],
+  [
+   "INSERT",
+   "DELETE",
+   "INTERSECT",
+   "ALTER TABLE"
+  ],
+  [
+   "ALTER TABLE",
+   "WITH RECURSIVE",
+   "ROWS",
+   "RANGE"
+  ],
+  [
+   "LIMIT",
+   "FOR UPDATE",
+   "ROLLUP",
+   "NOT EXISTS"
+  ],
+  [
+   "HAVING",
+   "WHERE",
+   "ORDER BY"
+  ],
+  [
+   "AVG"
+  ],
+  [
+   "COUNT(DISTINCT x)",
+   "MAX(x)",
+   "LAG(x)",
+   "COALESCE(x,y)"
+  ],
+  [
+   "EXISTS",
+   "DISTINCT",
+   "CROSS JOIN",
+   "BETWEEN"
+  ],
+  [
+   "DENSE_RANK()",
+   "COUNT(DISTINCT x)",
+   "MIN(x)",
+   "COALESCE(x,y)"
+  ],
+  [
+   "NULLIF(x,y)",
+   "RANK()",
+   "MAX(x)",
+   "LAG(x)"
+  ],
+  [
+   "COALESCE(x,y)",
+   "COUNT(DISTINCT x)",
+   "RANK()",
+   "NULLIF(x,y)"
+  ],
+  [
+   "GROUP BY",
+   "EXISTS",
+   "INNER JOIN",
+   "DISTINCT"
+  ],
+  [
+   "ROW_NUMBER()",
+   "MAX(x)",
+   "NULLIF(x,y)",
+   "MIN(x)"
+  ],
+  [
+   "RANK()",
+   "MIN(x)",
+   "NULLIF(x,y)",
+   "COUNT(*)"
+  ],
+  [
+   "IS NULL",
+   "LIKE",
+   "ORDER BY",
+   "GROUP BY"
+  ],
+  [
+   "LAG(x)",
+   "MAX(x)",
+   "MIN(x)",
+   "ROW_NUMBER()"
+  ],
+  [
+   "LIKE",
+   "WHERE",
+   "UNION ALL",
+   "GROUP BY"
+  ],
+  [
+   "CROSS JOIN",
+   "IS NULL",
+   "WHERE",
+   "LIKE"
+  ],
+  [
+   "INNER JOIN",
+   "IS NULL",
+   "DISTINCT",
+   "CROSS JOIN"
+  ],
+  [
+   "LEAD",
+   "FOR UPDATE",
+   "NTILE",
+   "ROLLUP"
+  ],
+  [
+   "divide ordered rows into numbered buckets",
+   "combine compatible queries while eliminating duplicates",
+   "walk a hierarchy using a recursive CTE",
+   "avoid waiting on rows held by other workers"
+  ],
+  [
+   "PERCENT_RANK",
+   "NOT EXISTS",
+   "ROLLUP",
+   "WITH RECURSIVE"
+  ],
+  [
+   "CUME_DIST",
+   "FOR UPDATE",
+   "LEAD",
+   "WITH RECURSIVE"
+  ],
+  [
+   "restart window calculations per group",
+   "measure the fraction preceding or tied with this row",
+   "walk a hierarchy using a recursive CTE",
+   "read a later row without a self join"
+  ],
+  [
+   "ROWS",
+   "NTILE",
+   "RANGE",
+   "ROLLUP"
+  ],
+  [
+   "RANGE",
+   "PARTITION BY",
+   "NTILE",
+   "EXPLAIN ANALYZE"
+  ],
+  [
+   "walk a hierarchy using a recursive CTE",
+   "normalize rank using partition size minus one",
+   "define a frame using ordering values",
+   "define a window frame using physical offsets"
+  ],
+  [
+   "NOT EXISTS",
+   "CUME_DIST",
+   "LEAD",
+   "RANGE"
+  ],
+  [
+   "EXPLAIN ANALYZE",
+   "ROWS",
+   "ROLLUP",
+   "PERCENT_RANK"
+  ],
+  [
+   "lock selected rows for later modification",
+   "avoid waiting on rows held by other workers",
+   "divide ordered rows into numbered buckets",
+   "inspect actual iterator timings in MySQL"
+  ],
+  [
+   "SKIP LOCKED",
+   "EXPLAIN ANALYZE",
+   "UNION",
+   "ROLLUP"
+  ],
+  [
+   "ROLLUP",
+   "RANGE",
+   "EXPLAIN ANALYZE",
+   "UNION"
+  ],
+  [
+   "combine compatible queries while eliminating duplicates",
+   "produce hierarchical subtotals",
+   "divide ordered rows into numbered buckets",
+   "lock selected rows for later modification"
+  ],
+  [
+   "INTERSECT",
+   "NOT EXISTS",
+   "FOR UPDATE",
+   "PERCENT_RANK"
+  ]
+ ],
+ [
+  [
+   "object",
+   "array",
+   "list"
+  ],
+  [
+   "map"
+  ],
+  [
+   "filter",
+   "every",
+   "findIndex",
+   "some"
+  ],
+  [
+   "every",
+   "splice",
+   "find",
+   "reduce"
+  ],
+  [
+   "JSON.stringify",
+   "Number.isNaN",
+   "Promise.any",
+   "JSON.parse"
+  ],
+  [
+   "JSON.parse",
+   "JSON.stringify",
+   "Object.freeze",
+   "Promise.race"
+  ],
+  [
+   "Array.isArray",
+   "JSON.parse",
+   "Number.isNaN",
+   "Promise.race"
+  ],
+  [
+   "find",
+   "some",
+   "slice",
+   "splice"
+  ],
+  [
+   "Object.keys",
+   "Promise.any",
+   "Promise.race",
+   "Number.isNaN"
+  ],
+  [
+   "join",
+   "flat",
+   "findIndex",
+   "reduce"
+  ],
+  [
+   "const",
+   "Proxy",
+   "Map",
+   "let"
+  ],
+  [
+   "let",
+   "queueMicrotask",
+   "Symbol.iterator",
+   "Reflect.get"
+  ],
+  [
+   "Set",
+   "Promise.allSettled",
+   "queueMicrotask",
+   "Symbol.asyncIterator"
+  ],
+  [
+   "Map",
+   "AbortController",
+   "Reflect.get",
+   "Promise.reject"
+  ],
+  [
+   "typeof",
+   "Proxy",
+   "const",
+   "WeakMap"
+  ],
+  [
+   "2",
+   "1",
+   "Neither"
+  ],
+  [
+   "Number.isNaN",
+   "Array.isArray",
+   "JSON.parse",
+   "JSON.stringify"
+  ],
+  [
+   "slice",
+   "filter",
+   "flat",
+   "some"
+  ],
+  [
+   "Promise.any",
+   "Number.isNaN",
+   "JSON.parse",
+   "Promise.race"
+  ],
+  [
+   "map",
+   "findIndex",
+   "filter",
+   "splice"
+  ],
+  [
+   "reduce",
+   "slice",
+   "find",
+   "filter"
+  ],
+  [
+   "Promise.allSettled",
+   "Promise.race",
+   "Array.isArray",
+   "Promise.all"
+  ],
+  [
+   "findIndex",
+   "reduce",
+   "find",
+   "flat"
+  ],
+  [
+   "Object.entries",
+   "Promise.all",
+   "Promise.race",
+   "Promise.allSettled"
+  ],
+  [
+   "splice",
+   "reduce",
+   "join",
+   "some"
+  ],
+  [
+   "Promise.race",
+   "Array.isArray",
+   "Number.isNaN",
+   "Object.entries"
+  ],
+  [
+   "Object.freeze",
+   "Promise.race",
+   "Object.keys",
+   "Promise.allSettled"
+  ],
+  [
+   "some",
+   "every",
+   "filter",
+   "flat"
+  ],
+  [
+   "Promise.all",
+   "Number.isNaN",
+   "JSON.parse",
+   "Promise.any"
+  ],
+  [
+   "flat",
+   "splice",
+   "slice",
+   "reduce"
+  ],
+  [
+   "queueMicrotask",
+   "WeakMap",
+   "Promise.reject",
+   "Object.is"
+  ],
+  [
+   "copy supported cyclic data graphs",
+   "schedule work after this stack before the next task",
+   "cancel a pending fetch",
+   "create a rejected promise with a specified reason"
+  ],
+  [
+   "WeakMap",
+   "Object.create",
+   "Promise.resolve",
+   "Object.is"
+  ],
+  [
+   "Proxy",
+   "Symbol.asyncIterator",
+   "Promise.reject",
+   "AbortController"
+  ],
+  [
+   "forward property reads with a specified receiver",
+   "specify enumerability and writability",
+   "keep each outcome even after failures",
+   "distinguish positive zero from negative zero in equality"
+  ],
+  [
+   "Symbol.iterator",
+   "Reflect.get",
+   "Promise.reject",
+   "Promise.allSettled"
+  ],
+  [
+   "Symbol.asyncIterator",
+   "Promise.reject",
+   "queueMicrotask",
+   "Promise.resolve"
+  ],
+  [
+   "assimilate a thenable",
+   "customize synchronous for-of traversal",
+   "attach metadata without retaining object keys",
+   "cancel a pending fetch"
+  ],
+  [
+   "AbortController",
+   "Object.is",
+   "Reflect.get",
+   "Proxy"
+  ],
+  [
+   "Object.is",
+   "Function.bind",
+   "structuredClone",
+   "WeakMap"
+  ],
+  [
+   "create an object with a specified prototype",
+   "specify enumerability and writability",
+   "distinguish positive zero from negative zero in equality",
+   "assimilate a thenable"
+  ],
+  [
+   "Object.defineProperty",
+   "AbortController",
+   "Promise.allSettled",
+   "Promise.resolve"
+  ],
+  [
+   "Function.bind",
+   "structuredClone",
+   "Promise.reject",
+   "Object.is"
+  ],
+  [
+   "keep each outcome even after failures",
+   "cancel a pending fetch",
+   "customize for-await traversal",
+   "customize synchronous for-of traversal"
+  ],
+  [
+   "Promise.reject",
+   "Proxy",
+   "AbortController",
+   "Symbol.iterator"
+  ]
+ ],
+ [
+  [
+   "@RestController",
+   "@Service",
+   "@Repository"
+  ],
+  [
+   "GetMapping"
+  ],
+  [
+   "@RequestParam",
+   "@PutMapping",
+   "@PathVariable",
+   "@RequestHeader"
+  ],
+  [
+   "@RequestHeader",
+   "@RequestParam",
+   "@PathVariable",
+   "@DeleteMapping"
+  ],
+  [
+   "@Repository",
+   "@SpringBootTest",
+   "@Bean",
+   "@Transactional"
+  ],
+  [
+   "@Value",
+   "@Bean",
+   "@Repository",
+   "@Profile"
+  ],
+  [
+   "@PutMapping",
+   "@PathVariable",
+   "@RequestBody",
+   "@RestControllerAdvice"
+  ],
+  [
+   "@PathVariable",
+   "@RequestHeader",
+   "@RequestBody",
+   "@ResponseStatus"
+  ],
+  [
+   "@PostMapping",
+   "@ResponseStatus",
+   "@PutMapping",
+   "@RequestHeader"
+  ],
+  [
+   "@RequestBody",
+   "@PathVariable",
+   "@PostMapping",
+   "@PatchMapping"
+  ],
+  [
+   "@Service",
+   "@ConditionalOnMissingBean",
+   "@EntityGraph",
+   "@ResponseBody"
+  ],
+  [
+   "@Component",
+   "@RestControllerAdvice",
+   "@PreAuthorize",
+   "@ConditionalOnMissingBean"
+  ],
+  [
+   "@Autowired",
+   "@EntityGraph",
+   "@DataJpaTest",
+   "@Version"
+  ],
+  [
+   "@Valid",
+   "@ConditionalOnProperty",
+   "@TransactionalEventListener",
+   "@Service"
+  ],
+  [
+   "@ResponseBody",
+   "NESTED",
+   "@Component",
+   "@Valid"
+  ],
+  [
+   "RuntimeException",
+   "IOException",
+   "SQLException"
+  ],
+  [
+   "@ResponseStatus",
+   "@RequestParam",
+   "@PathVariable",
+   "@ExceptionHandler"
+  ],
+  [
+   "@SpringBootTest",
+   "@Repository",
+   "@Transactional",
+   "@Value"
+  ],
+  [
+   "@Configuration",
+   "@Bean",
+   "@Value",
+   "@Transactional"
+  ],
+  [
+   "@Primary",
+   "@Value",
+   "@Profile",
+   "@SpringBootTest"
+  ],
+  [
+   "@Transactional",
+   "@Qualifier",
+   "@Bean",
+   "@Primary"
+  ],
+  [
+   "@Scheduled",
+   "@Configuration",
+   "@WebMvcTest",
+   "@Value"
+  ],
+  [
+   "@RestControllerAdvice",
+   "@PatchMapping",
+   "@PathVariable",
+   "@RequestParam"
+  ],
+  [
+   "@ExceptionHandler",
+   "@RequestBody",
+   "@PathVariable",
+   "@PatchMapping"
+  ],
+  [
+   "@Bean",
+   "@Scheduled",
+   "@Value",
+   "@Transactional"
+  ],
+  [
+   "@Profile",
+   "@Configuration",
+   "@Bean",
+   "@Scheduled"
+  ],
+  [
+   "@Qualifier",
+   "@SpringBootTest",
+   "@WebMvcTest",
+   "@Repository"
+  ],
+  [
+   "@WebMvcTest",
+   "@Configuration",
+   "@Repository",
+   "@SpringBootTest"
+  ],
+  [
+   "@DeleteMapping",
+   "@PutMapping",
+   "@RequestHeader",
+   "@ResponseStatus"
+  ],
+  [
+   "@PatchMapping",
+   "@DeleteMapping",
+   "@RequestHeader",
+   "@ResponseStatus"
+  ],
+  [
+   "@ConditionalOnMissingBean",
+   "@DynamicPropertySource",
+   "@TransactionalEventListener",
+   "@CacheEvict"
+  ],
+  [
+   "enable configuration by a property value",
+   "centralize JSON error handling across controllers",
+   "check method permissions before invocation",
+   "detect conflicting JPA updates optimistically"
+  ],
+  [
+   "@DataJpaTest",
+   "@EntityGraph",
+   "@RestControllerAdvice",
+   "@Version"
+  ],
+  [
+   "@ConfigurationProperties",
+   "MANDATORY",
+   "@DataJpaTest",
+   "@DynamicPropertySource"
+  ],
+  [
+   "handle events after transaction commit by default",
+   "back off when a bean already exists",
+   "fail when no transaction exists",
+   "centralize JSON error handling across controllers"
+  ],
+  [
+   "REQUIRES_NEW",
+   "@TransactionalEventListener",
+   "@CacheEvict",
+   "@ConfigurationProperties"
+  ],
+  [
+   "MANDATORY",
+   "@DataJpaTest",
+   "@EntityGraph",
+   "@TransactionalEventListener"
+  ],
+  [
+   "use a savepoint inside a supported transaction",
+   "back off when a bean already exists",
+   "handle events after transaction commit by default",
+   "detect conflicting JPA updates optimistically"
+  ],
+  [
+   "@Version",
+   "@Retryable",
+   "@PreAuthorize",
+   "@EntityGraph"
+  ],
+  [
+   "@EntityGraph",
+   "@Version",
+   "@Retryable",
+   "@CacheEvict"
+  ],
+  [
+   "invalidate cached method results",
+   "test the persistence slice",
+   "suspend an outer transaction and start an independent one",
+   "customize the fetch plan for a repository query"
+  ],
+  [
+   "@PreAuthorize",
+   "@EntityGraph",
+   "@TransactionalEventListener",
+   "MANDATORY"
+  ],
+  [
+   "@RestControllerAdvice",
+   "@ConditionalOnProperty",
+   "@DataJpaTest",
+   "@Retryable"
+  ],
+  [
+   "request retries on a proxied invocation with Spring Retry enabled",
+   "centralize JSON error handling across controllers",
+   "enable configuration by a property value",
+   "invalidate cached method results"
+  ],
+  [
+   "@DynamicPropertySource",
+   "MANDATORY",
+   "@Retryable",
+   "@PreAuthorize"
+  ]
+ ],
+ [
+  [
+   "Dockerfile",
+   "Container ID",
+   "Volume"
+  ],
+  [
+   "build"
+  ],
+  [
+   "-p 8080:80",
+   "-p 80:8080",
+   "--expose 8080"
+  ],
+  [
+   "docker stop",
+   "docker push",
+   "docker logs",
+   "docker exec"
+  ],
+  [
+   "docker push",
+   "docker images",
+   "docker ps",
+   "docker inspect"
+  ],
+  [
+   "WORKDIR",
+   "ENTRYPOINT",
+   "ARG",
+   "USER"
+  ],
+  [
+   "COPY",
+   "WORKDIR",
+   "USER",
+   "CMD"
+  ],
+  [
+   "docker images",
+   "docker logs",
+   "docker rm",
+   "docker stop"
+  ],
+  [
+   "FROM",
+   "HEALTHCHECK",
+   "ENV",
+   "WORKDIR"
+  ],
+  [
+   "docker ps",
+   "docker rm",
+   "docker exec",
+   "docker stop"
+  ],
+  [
+   "docker ps -a",
+   "bind mount",
+   "tmpfs mount",
+   "docker restart"
+  ],
+  [
+   "docker tag",
+   ".dockerignore",
+   "--cpus",
+   "--cap-drop"
+  ],
+  [
+   "docker build",
+   "multi-stage build",
+   "--init",
+   "cache mount"
+  ],
+  [
+   "docker compose up",
+   "--memory",
+   "BuildKit secret mount",
+   "docker buildx"
+  ],
+  [
+   "docker restart",
+   "multi-stage build",
+   "exec form",
+   "docker compose up"
+  ],
+  [
+   "ENV",
+   "RUN",
+   "COPY",
+   "ARG"
+  ],
+  [
+   "USER",
+   "ENV",
+   "FROM",
+   "ENTRYPOINT"
+  ],
+  [
+   "CMD",
+   "WORKDIR",
+   "ARG",
+   "ENV"
+  ],
+  [
+   "HEALTHCHECK",
+   "COPY",
+   "EXPOSE",
+   "USER"
+  ],
+  [
+   "ENTRYPOINT",
+   "EXPOSE",
+   "HEALTHCHECK",
+   "RUN"
+  ],
+  [
+   "docker pull",
+   "docker run",
+   "docker rm",
+   "docker exec"
+  ],
+  [
+   "docker exec",
+   "docker push",
+   "docker stats",
+   "docker pull"
+  ],
+  [
+   "docker stats",
+   "docker run",
+   "docker ps",
+   "docker push"
+  ],
+  [
+   "RUN",
+   "WORKDIR",
+   "COPY",
+   "EXPOSE"
+  ],
+  [
+   "docker logs",
+   "docker ps",
+   "docker exec",
+   "docker images"
+  ],
+  [
+   "docker inspect",
+   "docker logs",
+   "docker stats",
+   "docker ps"
+  ],
+  [
+   "docker rm",
+   "docker ps",
+   "docker run",
+   "docker stats"
+  ],
+  [
+   "ARG",
+   "CMD",
+   "WORKDIR",
+   "EXPOSE"
+  ],
+  [
+   "docker run",
+   "docker rm",
+   "docker logs",
+   "docker stats"
+  ],
+  [
+   "EXPOSE",
+   "ENTRYPOINT",
+   "ARG",
+   "CMD"
+  ],
+  [
+   "multi-stage build",
+   "tmpfs mount",
+   "digest pinning",
+   "docker buildx"
+  ],
+  [
+   "keep unwanted paths out of the build context",
+   "select immutable image content despite tag updates",
+   "keep temporary files in memory",
+   "reuse compiler downloads across builds"
+  ],
+  [
+   "digest pinning",
+   ".dockerignore",
+   "cache mount",
+   "named volume"
+  ],
+  [
+   "named volume",
+   "multi-stage build",
+   "--cpus",
+   "digest pinning"
+  ],
+  [
+   "share a specific host directory",
+   "avoid a shell between Docker and the main process",
+   "keep temporary files in memory",
+   "exclude build tools from the final runtime image"
+  ],
+  [
+   "tmpfs mount",
+   "multi-stage build",
+   ".dockerignore",
+   "BuildKit secret mount"
+  ],
+  [
+   "--read-only",
+   "BuildKit secret mount",
+   "multi-stage build",
+   "--cap-drop"
+  ],
+  [
+   "remove Linux capabilities",
+   "persist managed data across container replacement",
+   "reuse compiler downloads across builds",
+   "bound container memory"
+  ],
+  [
+   "--memory",
+   "--init",
+   "--read-only",
+   "digest pinning"
+  ],
+  [
+   "--cpus",
+   "--memory",
+   "docker buildx",
+   "--init"
+  ],
+  [
+   "forward signals and reap orphaned children",
+   "share a specific host directory",
+   "keep temporary files in memory",
+   "remove Linux capabilities"
+  ],
+  [
+   "exec form",
+   "--init",
+   "docker buildx",
+   "multi-stage build"
+  ],
+  [
+   "BuildKit secret mount",
+   "bind mount",
+   "named volume",
+   "--read-only"
+  ],
+  [
+   "reuse compiler downloads across builds",
+   "remove Linux capabilities",
+   "drive builds for multiple architectures",
+   "bound container memory"
+  ],
+  [
+   "docker buildx",
+   "cache mount",
+   ".dockerignore",
+   "--init"
+  ]
+ ],
+ [
+  [
+   "3",
+   "3.5",
+   "4"
+  ],
+  [
+   "&"
+  ],
+  [
+   "free",
+   "delete",
+   "clear"
+  ],
+  [
+   "const",
+   "break",
+   "volatile",
+   "enum"
+  ],
+  [
+   "fclose",
+   "strchr",
+   "calloc",
+   "strlen"
+  ],
+  [
+   "enum",
+   "static",
+   "extern",
+   "typedef"
+  ],
+  [
+   "strlen",
+   "strcmp",
+   "memset",
+   "calloc"
+  ],
+  [
+   "fopen",
+   "fclose",
+   "strchr",
+   "malloc"
+  ],
+  [
+   "sizeof",
+   "extern",
+   "union",
+   "typedef"
+  ],
+  [
+   "struct",
+   "static",
+   "union",
+   "typedef"
+  ],
+  [
+   "printf",
+   "_Atomic",
+   "va_copy",
+   "uintptr_t"
+  ],
+  [
+   "scanf",
+   "memcpy",
+   "flexible array member",
+   "_Alignof"
+  ],
+  [
+   "NULL",
+   "uintptr_t",
+   "snprintf",
+   "_Alignof"
+  ],
+  [
+   "return",
+   "ptrdiff_t",
+   "offsetof",
+   "restrict"
+  ],
+  [
+   "strtol",
+   "restrict",
+   "printf",
+   "flexible array member"
+  ],
+  [
+   "union",
+   "const",
+   "break",
+   "continue"
+  ],
+  [
+   "memmove",
+   "fgets",
+   "memset",
+   "fopen"
+  ],
+  [
+   "typedef",
+   "const",
+   "break",
+   "struct"
+  ],
+  [
+   "strchr",
+   "strlen",
+   "realloc",
+   "memmove"
+  ],
+  [
+   "malloc",
+   "realloc",
+   "memset",
+   "strlen"
+  ],
+  [
+   "strcmp",
+   "malloc",
+   "fopen",
+   "fclose"
+  ],
+  [
+   "break",
+   "enum",
+   "union",
+   "continue"
+  ],
+  [
+   "static",
+   "sizeof",
+   "struct",
+   "extern"
+  ],
+  [
+   "extern",
+   "sizeof",
+   "break",
+   "volatile"
+  ],
+  [
+   "volatile",
+   "typedef",
+   "extern",
+   "static"
+  ],
+  [
+   "fgets",
+   "strchr",
+   "realloc",
+   "fclose"
+  ],
+  [
+   "calloc",
+   "fgets",
+   "fopen",
+   "strchr"
+  ],
+  [
+   "realloc",
+   "memmove",
+   "malloc",
+   "calloc"
+  ],
+  [
+   "memset",
+   "fclose",
+   "strcmp",
+   "strchr"
+  ],
+  [
+   "continue",
+   "volatile",
+   "const",
+   "struct"
+  ],
+  [
+   "restrict",
+   "snprintf",
+   "_Static_assert",
+   "setjmp"
+  ],
+  [
+   "declare a C11 atomic object",
+   "restore a saved execution context",
+   "represent a difference of pointers within one array",
+   "limit formatted output by destination capacity"
+  ],
+  [
+   "_Alignof",
+   "setjmp",
+   "va_start",
+   "va_copy"
+  ],
+  [
+   "offsetof",
+   "flexible array member",
+   "uintptr_t",
+   "ptrdiff_t"
+  ],
+  [
+   "represent a sizeof result",
+   "declare a C11 atomic object",
+   "place a variable length tail after fixed struct fields",
+   "initialize variable argument traversal"
+  ],
+  [
+   "ptrdiff_t",
+   "offsetof",
+   "_Static_assert",
+   "uintptr_t"
+  ],
+  [
+   "uintptr_t",
+   "ptrdiff_t",
+   "setjmp",
+   "snprintf"
+  ],
+  [
+   "copy a known byte count between disjoint buffers",
+   "represent a sizeof result",
+   "compute a member byte offset",
+   "query a type alignment requirement"
+  ],
+  [
+   "snprintf",
+   "uintptr_t",
+   "va_copy",
+   "offsetof"
+  ],
+  [
+   "va_start",
+   "va_copy",
+   "uintptr_t",
+   "snprintf"
+  ],
+  [
+   "duplicate a variable argument cursor",
+   "compute a member byte offset",
+   "query a type alignment requirement",
+   "restore a saved execution context"
+  ],
+  [
+   "setjmp",
+   "_Static_assert",
+   "size_t",
+   "flexible array member"
+  ],
+  [
+   "longjmp",
+   "va_copy",
+   "size_t",
+   "ptrdiff_t"
+  ],
+  [
+   "check a constant condition at compile time",
+   "place a variable length tail after fixed struct fields",
+   "promise restricted aliasing for accessed objects",
+   "copy a known byte count between disjoint buffers"
+  ],
+  [
+   "flexible array member",
+   "va_copy",
+   "snprintf",
+   "restrict"
+  ]
+ ],
+ [
+  [
+   "std::vector<int>",
+   "std::list<int>",
+   "std::map<int,int>"
+  ],
+  [
+   "&"
+  ],
+  [
+   "namespace",
+   "constexpr",
+   "explicit",
+   "template"
+  ],
+  [
+   "override",
+   "constexpr",
+   "friend",
+   "noexcept"
+  ],
+  [
+   "virtual",
+   "override",
+   "template",
+   "constexpr"
+  ],
+  [
+   "std::stack",
+   "std::weak_ptr",
+   "std::priority_queue",
+   "std::unordered_map"
+  ],
+  [
+   "nullptr",
+   "final",
+   "noexcept",
+   "decltype"
+  ],
+  [
+   "std::queue",
+   "std::multiset",
+   "std::priority_queue",
+   "std::stack"
+  ],
+  [
+   "std::array",
+   "std::priority_queue",
+   "std::weak_ptr",
+   "std::list"
+  ],
+  [
+   "std::map",
+   "std::forward_list",
+   "std::unordered_map",
+   "std::queue"
+  ],
+  [
+   "std::string",
+   "std::forward",
+   "std::optional",
+   "std::launder"
+  ],
+  [
+   "std::sort",
+   "std::string",
+   "std::condition_variable",
+   "std::shared_ptr"
+  ],
+  [
+   "std::pair",
+   "std::condition_variable",
+   "std::launder",
+   "std::scoped_lock"
+  ],
+  [
+   "const",
+   "std::pair",
+   "std::atomic",
+   "std::visit"
+  ],
+  [
+   "auto",
+   "std::shared_ptr",
+   "std::optional",
+   "std::atomic"
+  ],
+  [
+   "unique_ptr",
+   "shared_ptr",
+   "weak_ptr"
+  ],
+  [
+   "final",
+   "virtual",
+   "override",
+   "explicit"
+  ],
+  [
+   "std::priority_queue",
+   "std::stack",
+   "std::map",
+   "std::list"
+  ],
+  [
+   "constexpr",
+   "noexcept",
+   "override",
+   "namespace"
+  ],
+  [
+   "noexcept",
+   "constexpr",
+   "nullptr",
+   "override"
+  ],
+  [
+   "decltype",
+   "template",
+   "virtual",
+   "nullptr"
+  ],
+  [
+   "friend",
+   "final",
+   "virtual",
+   "decltype"
+  ],
+  [
+   "std::unordered_map",
+   "std::stack",
+   "std::map",
+   "std::list"
+  ],
+  [
+   "std::set",
+   "std::map",
+   "std::array",
+   "std::forward_list"
+  ],
+  [
+   "std::multiset",
+   "std::queue",
+   "std::weak_ptr",
+   "std::set"
+  ],
+  [
+   "std::list",
+   "std::priority_queue",
+   "std::array",
+   "std::queue"
+  ],
+  [
+   "explicit",
+   "nullptr",
+   "friend",
+   "namespace"
+  ],
+  [
+   "template",
+   "constexpr",
+   "explicit",
+   "nullptr"
+  ],
+  [
+   "std::forward_list",
+   "std::multiset",
+   "std::weak_ptr",
+   "std::priority_queue"
+  ],
+  [
+   "std::weak_ptr",
+   "std::forward_list",
+   "std::multiset",
+   "std::map"
+  ],
+  [
+   "std::move",
+   "std::visit",
+   "std::unique_lock",
+   "std::variant"
+  ],
+  [
+   "preserve the original value category in a forwarding template",
+   "obtain a pointer to a replacement object under lifetime rules",
+   "perform shared counter updates without a data race using fetch_add",
+   "acquire multiple mutexes with deadlock avoidance"
+  ],
+  [
+   "std::shared_ptr",
+   "std::optional",
+   "std::visit",
+   "std::atomic"
+  ],
+  [
+   "std::atomic",
+   "std::optional",
+   "std::shared_ptr",
+   "std::string_view"
+  ],
+  [
+   "acquire multiple mutexes with deadlock avoidance",
+   "dispatch on the active variant alternative",
+   "share ownership by reference counting",
+   "perform shared counter updates without a data race using fetch_add"
+  ],
+  [
+   "std::unique_lock",
+   "std::enable_if",
+   "std::scoped_lock",
+   "std::optional"
+  ],
+  [
+   "std::condition_variable",
+   "std::string_view",
+   "requires",
+   "std::enable_if"
+  ],
+  [
+   "view contiguous data without ownership",
+   "express C++20 template constraints",
+   "wait for a notification using a unique lock",
+   "acquire multiple mutexes with deadlock avoidance"
+  ],
+  [
+   "std::string_view",
+   "std::variant",
+   "std::optional",
+   "std::condition_variable"
+  ],
+  [
+   "std::variant",
+   "std::condition_variable",
+   "std::atomic",
+   "requires"
+  ],
+  [
+   "represent a value that may be absent",
+   "acquire multiple mutexes with deadlock avoidance",
+   "cast an expression to an xvalue",
+   "view contiguous data without ownership"
+  ],
+  [
+   "std::visit",
+   "std::string_view",
+   "requires",
+   "std::launder"
+  ],
+  [
+   "std::launder",
+   "std::span",
+   "std::optional",
+   "std::move"
+  ],
+  [
+   "conditionally remove overloads by substitution failure",
+   "view contiguous data without ownership",
+   "perform shared counter updates without a data race using fetch_add",
+   "defer locking and unlock manually"
+  ],
+  [
+   "requires",
+   "std::optional",
+   "std::visit",
+   "std::string_view"
+  ]
+ ],
+ [
+  [
+   "HashSet<int>",
+   "List<int>",
+   "Queue<int>"
+  ],
+  [
+   "await"
+  ],
+  [
+   "Guest",
+   "null",
+   "An exception"
+  ],
+  [
+   "Distinct",
+   "SelectMany",
+   "GroupBy",
+   "Skip"
+  ],
+  [
+   "Where",
+   "OrderBy",
+   "Select",
+   "ThenBy"
+  ],
+  [
+   "List<T>",
+   "Queue<T>",
+   "LinkedList<T>",
+   "Stack<T>"
+  ],
+  [
+   "Dictionary<K,V>",
+   "List<T>",
+   "Task<T>",
+   "Func<T>"
+  ],
+  [
+   "Stack<T>",
+   "IDisposable",
+   "IEnumerable<T>",
+   "Func<T>"
+  ],
+  [
+   "OrderBy",
+   "Take",
+   "Skip",
+   "GroupBy"
+  ],
+  [
+   "Take",
+   "OrderBy",
+   "SelectMany",
+   "Distinct"
+  ],
+  [
+   "var",
+   "yield return",
+   "IQueryable<T>",
+   "SemaphoreSlim"
+  ],
+  [
+   "using",
+   "Memory<T>",
+   "ConfigureAwait(false)",
+   "SemaphoreSlim"
+  ],
+  [
+   "nameof",
+   "Task.WhenAny",
+   "ValueTask<T>",
+   "var"
+  ],
+  [
+   "ref",
+   "SemaphoreSlim",
+   "ValueTask<T>",
+   "Interlocked.Increment"
+  ],
+  [
+   "out",
+   "ref",
+   "yield return",
+   "var"
+  ],
+  [
+   "Select",
+   "Distinct",
+   "Take",
+   "GroupBy"
+  ],
+  [
+   "SortedSet<T>",
+   "List<T>",
+   "Queue<T>",
+   "Action<T>"
+  ],
+  [
+   "IEnumerable<T>",
+   "Queue<T>",
+   "Dictionary<K,V>",
+   "List<T>"
+  ],
+  [
+   "Task<T>",
+   "List<T>",
+   "Queue<T>",
+   "IEnumerable<T>"
+  ],
+  [
+   "Skip",
+   "GroupBy",
+   "Single",
+   "Take"
+  ],
+  [
+   "Func<T>",
+   "SortedSet<T>",
+   "LinkedList<T>",
+   "IEnumerable<T>"
+  ],
+  [
+   "IDisposable",
+   "Func<T>",
+   "SortedSet<T>",
+   "Task<T>"
+  ],
+  [
+   "GroupBy",
+   "Single",
+   "Where",
+   "Distinct"
+  ],
+  [
+   "LinkedList<T>",
+   "Action<T>",
+   "IEnumerable<T>",
+   "Task<T>"
+  ],
+  [
+   "SelectMany",
+   "ThenBy",
+   "Single",
+   "Where"
+  ],
+  [
+   "Action<T>",
+   "Task<T>",
+   "Func<T>",
+   "IDisposable"
+  ],
+  [
+   "Single",
+   "Take",
+   "ThenBy",
+   "OrderBy"
+  ],
+  [
+   "Queue<T>",
+   "Task<T>",
+   "LinkedList<T>",
+   "Stack<T>"
+  ],
+  [
+   "ThenBy",
+   "Where",
+   "GroupBy",
+   "Select"
+  ],
+  [
+   "Any",
+   "SelectMany",
+   "Skip",
+   "Select"
+  ],
+  [
+   "Span<T>",
+   "yield return",
+   "AsyncLocal<T>",
+   "CancellationToken"
+  ],
+  [
+   "carry a memory view across await boundaries",
+   "wait asynchronously for every task",
+   "provide expression trees for remote LINQ translation",
+   "store data in a logical async flow"
+  ],
+  [
+   "IAsyncEnumerable<T>",
+   "ConfigureAwait(false)",
+   "Task.WhenAny",
+   "yield return"
+  ],
+  [
+   "ValueTask<T>",
+   "record class",
+   "Interlocked.Increment",
+   "CancellationToken"
+  ],
+  [
+   "signal cooperative cancellation",
+   "restrict property assignment to initialization",
+   "wait asynchronously for every task",
+   "bound concurrent asynchronous operations"
+  ],
+  [
+   "Task.WhenAll",
+   "SemaphoreSlim",
+   "IQueryable<T>",
+   "Interlocked.Increment"
+  ],
+  [
+   "Task.WhenAny",
+   "CancellationToken",
+   "ValueTask<T>",
+   "IAsyncEnumerable<T>"
+  ],
+  [
+   "avoid requiring a captured context for continuation",
+   "emit one iterator value lazily",
+   "provide expression trees for remote LINQ translation",
+   "wait asynchronously for every task"
+  ],
+  [
+   "Interlocked.Increment",
+   "record class",
+   "ValueTask<T>",
+   "Memory<T>"
+  ],
+  [
+   "SemaphoreSlim",
+   "CancellationToken",
+   "Task.WhenAll",
+   "record class"
+  ],
+  [
+   "store data in a logical async flow",
+   "view contiguous memory without allocating a copy",
+   "provide expression trees for remote LINQ translation",
+   "increase a shared integer atomically"
+  ],
+  [
+   "IQueryable<T>",
+   "IAsyncEnumerable<T>",
+   "ConfigureAwait(false)",
+   "CancellationToken"
+  ],
+  [
+   "yield return",
+   "IAsyncEnumerable<T>",
+   "Memory<T>",
+   "SemaphoreSlim"
+  ],
+  [
+   "generate value equality for a reference type",
+   "provide expression trees for remote LINQ translation",
+   "avoid requiring a captured context for continuation",
+   "emit one iterator value lazily"
+  ],
+  [
+   "init",
+   "IQueryable<T>",
+   "Memory<T>",
+   "CancellationToken"
+  ]
+ ],
+ [
+  [
+   "go",
+   "run",
+   "async"
+  ],
+  [
+   ":="
+  ],
+  [
+   "func",
+   "chan",
+   "select",
+   "struct"
+  ],
+  [
+   "make",
+   "close",
+   "clear",
+   "cap"
+  ],
+  [
+   "len",
+   "delete",
+   "recover",
+   "panic"
+  ],
+  [
+   "package",
+   "const",
+   "chan",
+   "fallthrough"
+  ],
+  [
+   "struct",
+   "const",
+   "select",
+   "range"
+  ],
+  [
+   "import",
+   "defer",
+   "range",
+   "package"
+  ],
+  [
+   "const",
+   "struct",
+   "import",
+   "select"
+  ],
+  [
+   "append",
+   "cap",
+   "make",
+   "panic"
+  ],
+  [
+   "var",
+   "atomic.AddInt64",
+   "sync.Pool",
+   "map"
+  ],
+  [
+   "map",
+   "context.WithValue",
+   "sync.Pool",
+   "string"
+  ],
+  [
+   "for",
+   "sync.Once",
+   "map",
+   "errors.As"
+  ],
+  [
+   "string",
+   "errors.Is",
+   "sync.Once",
+   "atomic.AddInt64"
+  ],
+  [
+   "bool",
+   "errors.As",
+   "atomic.AddInt64",
+   "for"
+  ],
+  [
+   "Panic",
+   "Silent discard",
+   "Returns false"
+  ],
+  [
+   "select",
+   "struct",
+   "interface",
+   "func"
+  ],
+  [
+   "copy",
+   "clear",
+   "panic",
+   "recover"
+  ],
+  [
+   "clear",
+   "cap",
+   "new",
+   "append"
+  ],
+  [
+   "defer",
+   "const",
+   "range",
+   "fallthrough"
+  ],
+  [
+   "range",
+   "interface",
+   "chan",
+   "defer"
+  ],
+  [
+   "delete",
+   "new",
+   "make",
+   "recover"
+  ],
+  [
+   "close",
+   "cap",
+   "panic",
+   "len"
+  ],
+  [
+   "interface",
+   "fallthrough",
+   "func",
+   "range"
+  ],
+  [
+   "panic",
+   "cap",
+   "append",
+   "clear"
+  ],
+  [
+   "chan",
+   "defer",
+   "func",
+   "import"
+  ],
+  [
+   "new",
+   "close",
+   "recover",
+   "append"
+  ],
+  [
+   "recover",
+   "close",
+   "clear",
+   "new"
+  ],
+  [
+   "cap",
+   "new",
+   "delete",
+   "copy"
+  ],
+  [
+   "fallthrough",
+   "func",
+   "defer",
+   "range"
+  ],
+  [
+   "sync.Once",
+   "buffered channel",
+   "io.TeeReader",
+   "sync.Pool"
+  ],
+  [
+   "wait for a group of goroutines",
+   "copy bytes to a writer as they are read",
+   "disable a select case dynamically",
+   "allow sends without a receiver until capacity is reached"
+  ],
+  [
+   "sync.RWMutex",
+   "atomic.AddInt64",
+   "errors.Is",
+   "sync.WaitGroup"
+  ],
+  [
+   "sync.Pool",
+   "sync.RWMutex",
+   "nil channel",
+   "errors.As"
+  ],
+  [
+   "provide specialized concurrent key storage",
+   "attach request scoped metadata",
+   "add to a shared integer atomically",
+   "cap bytes read from an input"
+  ],
+  [
+   "context.WithTimeout",
+   "context.WithValue",
+   "errors.As",
+   "errors.Is"
+  ],
+  [
+   "context.WithValue",
+   "io.TeeReader",
+   "sync.RWMutex",
+   "context.WithTimeout"
+  ],
+  [
+   "match a target through wrapped errors",
+   "allow shared readers and exclusive writers",
+   "cap bytes read from an input",
+   "provide specialized concurrent key storage"
+  ],
+  [
+   "errors.As",
+   "nil channel",
+   "sync.Once",
+   "sync.RWMutex"
+  ],
+  [
+   "io.LimitReader",
+   "errors.As",
+   "io.TeeReader",
+   "go test -race"
+  ],
+  [
+   "copy bytes to a writer as they are read",
+   "run initialization exactly once",
+   "match a target through wrapped errors",
+   "extract a matching error type through wrapping"
+  ],
+  [
+   "nil channel",
+   "errors.As",
+   "io.TeeReader",
+   "io.LimitReader"
+  ],
+  [
+   "buffered channel",
+   "go test -race",
+   "sync.RWMutex",
+   "errors.As"
+  ],
+  [
+   "add to a shared integer atomically",
+   "extract a matching error type through wrapping",
+   "allow sends without a receiver until capacity is reached",
+   "detect concurrent conflicting accesses at runtime"
+  ],
+  [
+   "go test -race",
+   "sync.Map",
+   "sync.Pool",
+   "errors.As"
+  ]
+ ],
+ [
+  [
+   "Ownership moves to b",
+   "Both own it",
+   "A deep copy is made"
+  ],
+  [
+   "mut"
+  ],
+  [
+   "Result",
+   "Option",
+   "Vec"
+  ],
+  [
+   "BTreeMap<K,V>",
+   "HashSet<T>",
+   "HashMap<K,V>",
+   "Mutex<T>"
+  ],
+  [
+   "pub",
+   "loop",
+   "impl",
+   "match"
+  ],
+  [
+   "match",
+   "struct",
+   "mod",
+   "impl"
+  ],
+  [
+   "HashSet<T>",
+   "HashMap<K,V>",
+   "BTreeMap<K,V>",
+   "VecDeque<T>"
+  ],
+  [
+   "Vec<T>",
+   "HashSet<T>",
+   "Mutex<T>",
+   "Option<T>"
+  ],
+  [
+   "Box<T>",
+   "HashMap<K,V>",
+   "Vec<T>",
+   "RefCell<T>"
+  ],
+  [
+   "Option<T>",
+   "Rc<T>",
+   "Arc<T>",
+   "Vec<T>"
+  ],
+  [
+   "String",
+   "Drop",
+   "Cow",
+   "str"
+  ],
+  [
+   "str",
+   "From",
+   "let",
+   "PhantomData"
+  ],
+  [
+   "let",
+   "Deref",
+   "String",
+   "Vec::push"
+  ],
+  [
+   "const",
+   "Pin",
+   "Cow",
+   "Drop"
+  ],
+  [
+   "Vec::push",
+   "Drop",
+   "Deref",
+   "RwLock"
+  ],
+  [
+   "impl",
+   "move",
+   "trait",
+   "loop"
+  ],
+  [
+   "loop",
+   "use",
+   "fn",
+   "enum"
+  ],
+  [
+   "Arc<T>",
+   "BTreeMap<K,V>",
+   "Mutex<T>",
+   "HashMap<K,V>"
+  ],
+  [
+   "mod",
+   "struct",
+   "fn",
+   "pub"
+  ],
+  [
+   "trait",
+   "impl",
+   "move",
+   "mod"
+  ],
+  [
+   "fn",
+   "move",
+   "trait",
+   "impl"
+  ],
+  [
+   "HashMap<K,V>",
+   "HashSet<T>",
+   "Rc<T>",
+   "Option<T>"
+  ],
+  [
+   "VecDeque<T>",
+   "Rc<T>",
+   "Arc<T>",
+   "Vec<T>"
+  ],
+  [
+   "enum",
+   "mod",
+   "trait",
+   "fn"
+  ],
+  [
+   "Mutex<T>",
+   "Arc<T>",
+   "HashMap<K,V>",
+   "Option<T>"
+  ],
+  [
+   "use",
+   "impl",
+   "trait",
+   "fn"
+  ],
+  [
+   "RefCell<T>",
+   "Mutex<T>",
+   "Arc<T>",
+   "Rc<T>"
+  ],
+  [
+   "struct",
+   "match",
+   "enum",
+   "loop"
+  ],
+  [
+   "move",
+   "fn",
+   "enum",
+   "loop"
+  ],
+  [
+   "Rc<T>",
+   "RefCell<T>",
+   "Mutex<T>",
+   "HashMap<K,V>"
+  ],
+  [
+   "Send",
+   "PhantomData",
+   "From",
+   "Deref"
+  ],
+  [
+   "allow shared references across thread boundaries",
+   "allow multiple readers or one writer",
+   "allow ownership transfer across thread boundaries",
+   "initialize a shared cell once"
+  ],
+  [
+   "Cow",
+   "Iterator::filter_map",
+   "Send",
+   "From"
+  ],
+  [
+   "Weak",
+   "RwLock",
+   "Drop",
+   "Send"
+  ],
+  [
+   "allow multiple readers or one writer",
+   "define an infallible conversion",
+   "define a fallible conversion",
+   "allow shared references across thread boundaries"
+  ],
+  [
+   "Pin",
+   "dyn Trait",
+   "OnceLock",
+   "Weak"
+  ],
+  [
+   "Drop",
+   "From",
+   "Iterator::filter_map",
+   "PhantomData"
+  ],
+  [
+   "customize dereference behavior",
+   "initialize a shared cell once",
+   "allow ownership transfer across thread boundaries",
+   "clone borrowed data only on mutation"
+  ],
+  [
+   "Iterator::filter_map",
+   "Iterator::flat_map",
+   "Weak",
+   "Cow"
+  ],
+  [
+   "Iterator::flat_map",
+   "TryFrom",
+   "Pin",
+   "Drop"
+  ],
+  [
+   "define an infallible conversion",
+   "define a fallible conversion",
+   "initialize a shared cell once",
+   "allow shared references across thread boundaries"
+  ],
+  [
+   "TryFrom",
+   "PhantomData",
+   "Cow",
+   "OnceLock"
+  ],
+  [
+   "OnceLock",
+   "Weak",
+   "From",
+   "Pin"
+  ],
+  [
+   "choose methods via dynamic dispatch",
+   "prevent moving a pinned target lacking Unpin",
+   "transform items while skipping None",
+   "allow shared references across thread boundaries"
+  ],
+  [
+   "PhantomData",
+   "Cow",
+   "Iterator::filter_map",
+   "From"
+  ]
+ ],
+ [
+  [
+   "123",
+   "15",
+   "Error"
+  ],
+  [
+   "$"
+  ],
+  [
+   "===",
+   "==",
+   "="
+  ],
+  [
+   "count",
+   "array_reverse",
+   "array_shift",
+   "array_pop"
+  ],
+  [
+   "strlen",
+   "json_decode",
+   "str_replace",
+   "json_encode"
+  ],
+  [
+   "implode",
+   "strtolower",
+   "strpos",
+   "str_replace"
+  ],
+  [
+   "trim",
+   "strlen",
+   "json_decode",
+   "strtolower"
+  ],
+  [
+   "substr",
+   "implode",
+   "trim",
+   "strtolower"
+  ],
+  [
+   "strtolower",
+   "implode",
+   "strpos",
+   "explode"
+  ],
+  [
+   "json_encode",
+   "trim",
+   "json_decode",
+   "str_replace"
+  ],
+  [
+   "echo",
+   "match",
+   "declare(strict_types=1)",
+   "PDO::rollBack"
+  ],
+  [
+   "isset",
+   "PDO::beginTransaction",
+   "__get",
+   "password_hash"
+  ],
+  [
+   "empty",
+   "WeakMap",
+   "PDO::prepare",
+   "PDO::rollBack"
+  ],
+  [
+   "array_merge",
+   "WeakMap",
+   "isset",
+   "finally"
+  ],
+  [
+   "strtoupper",
+   "match",
+   "__invoke",
+   "declare(strict_types=1)"
+  ],
+  [
+   "json_decode",
+   "htmlspecialchars",
+   "json_encode",
+   "substr"
+  ],
+  [
+   "array_unique",
+   "array_values",
+   "array_pop",
+   "array_keys"
+  ],
+  [
+   "strpos",
+   "explode",
+   "implode",
+   "strtolower"
+  ],
+  [
+   "array_keys",
+   "array_reduce",
+   "array_shift",
+   "in_array"
+  ],
+  [
+   "array_map",
+   "array_unique",
+   "count",
+   "array_keys"
+  ],
+  [
+   "array_filter",
+   "in_array",
+   "array_shift",
+   "array_values"
+  ],
+  [
+   "htmlspecialchars",
+   "str_replace",
+   "strlen",
+   "json_encode"
+  ],
+  [
+   "array_reverse",
+   "in_array",
+   "array_reduce",
+   "array_pop"
+  ],
+  [
+   "array_values",
+   "count",
+   "array_map",
+   "array_shift"
+  ],
+  [
+   "in_array",
+   "array_values",
+   "array_keys",
+   "count"
+  ],
+  [
+   "array_reduce",
+   "array_map",
+   "array_values",
+   "array_reverse"
+  ],
+  [
+   "explode",
+   "json_encode",
+   "strtolower",
+   "htmlspecialchars"
+  ],
+  [
+   "str_replace",
+   "substr",
+   "explode",
+   "strlen"
+  ],
+  [
+   "array_pop",
+   "array_filter",
+   "array_values",
+   "array_unique"
+  ],
+  [
+   "array_shift",
+   "in_array",
+   "array_pop",
+   "array_map"
+  ],
+  [
+   "PDO::prepare",
+   "WeakMap",
+   "declare(strict_types=1)",
+   "password_hash"
+  ],
+  [
+   "disable autocommit for a transaction",
+   "produce generator values lazily",
+   "enable strict scalar calls from a file",
+   "make an object callable"
+  ],
+  [
+   "PDO::rollBack",
+   "__call",
+   "password_hash",
+   "__invoke"
+  ],
+  [
+   "password_hash",
+   "__invoke",
+   "WeakMap",
+   "JSON_THROW_ON_ERROR"
+  ],
+  [
+   "check a password against its stored digest",
+   "raise JsonException for failed JSON conversion",
+   "make an object callable",
+   "select an expression using strict comparisons"
+  ],
+  [
+   "yield",
+   "PDO::rollBack",
+   "declare(strict_types=1)",
+   "__call"
+  ],
+  [
+   "finally",
+   "__invoke",
+   "password_hash",
+   "password_verify"
+  ],
+  [
+   "reuse method implementations across unrelated classes",
+   "select an expression using strict comparisons",
+   "raise JsonException for failed JSON conversion",
+   "check a password against its stored digest"
+  ],
+  [
+   "__invoke",
+   "password_verify",
+   "PDO::rollBack",
+   "PDO::beginTransaction"
+  ],
+  [
+   "__call",
+   "match",
+   "finally",
+   "PDO::beginTransaction"
+  ],
+  [
+   "handle inaccessible property reads",
+   "reuse method implementations across unrelated classes",
+   "prepare SQL with parameter placeholders",
+   "run cleanup after try or catch"
+  ],
+  [
+   "declare(strict_types=1)",
+   "JSON_THROW_ON_ERROR",
+   "__call",
+   "PDO::prepare"
+  ],
+  [
+   "match",
+   "declare(strict_types=1)",
+   "PDO::beginTransaction",
+   "PDO::prepare"
+  ],
+  [
+   "associate data without retaining object keys",
+   "enable strict scalar calls from a file",
+   "create a salted password digest",
+   "prepare SQL with parameter placeholders"
+  ],
+  [
+   "JSON_THROW_ON_ERROR",
+   "PDO::prepare",
+   "password_hash",
+   "trait"
+  ]
+ ],
+ [
+  [
+   "val",
+   "var",
+   "lateinit var"
+  ],
+  [
+   "?"
+  ],
+  [
+   "Returns null",
+   "Throws",
+   "Returns zero"
+  ],
+  [
+   "when",
+   "companion object",
+   "open",
+   "is"
+  ],
+  [
+   "map",
+   "associateBy",
+   "filter",
+   "drop"
+  ],
+  [
+   "filter",
+   "flatMap",
+   "map",
+   "distinct"
+  ],
+  [
+   "is",
+   "sealed class",
+   "suspend",
+   "companion object"
+  ],
+  [
+   "groupBy",
+   "filter",
+   "flatMap",
+   "distinct"
+  ],
+  [
+   "firstOrNull",
+   "singleOrNull",
+   "fold",
+   "map"
+  ],
+  [
+   "fun",
+   "open",
+   "sealed class",
+   "override"
+  ],
+  [
+   "var",
+   "collectLatest",
+   "mutableListOf",
+   "noinline"
+  ],
+  [
+   "listOf",
+   "out",
+   "var",
+   "async"
+  ],
+  [
+   "mutableListOf",
+   "by lazy",
+   "var",
+   "out"
+  ],
+  [
+   "let",
+   "in",
+   "launch",
+   "crossinline"
+  ],
+  [
+   "apply",
+   "crossinline",
+   "noinline",
+   "collectLatest"
+  ],
+  [
+   "open",
+   "is",
+   "fun",
+   "when"
+  ],
+  [
+   "suspend",
+   "when",
+   "open",
+   "is"
+  ],
+  [
+   "lateinit",
+   "fun",
+   "object",
+   "sealed class"
+  ],
+  [
+   "take",
+   "fold",
+   "firstOrNull",
+   "singleOrNull"
+  ],
+  [
+   "singleOrNull",
+   "distinct",
+   "flatMap",
+   "groupBy"
+  ],
+  [
+   "sealed class",
+   "suspend",
+   "fun",
+   "data class"
+  ],
+  [
+   "distinct",
+   "drop",
+   "firstOrNull",
+   "associateBy"
+  ],
+  [
+   "override",
+   "fun",
+   "companion object",
+   "lateinit"
+  ],
+  [
+   "data class",
+   "fun",
+   "suspend",
+   "lateinit"
+  ],
+  [
+   "drop",
+   "take",
+   "fold",
+   "distinct"
+  ],
+  [
+   "fold",
+   "distinct",
+   "take",
+   "flatMap"
+  ],
+  [
+   "associateBy",
+   "groupBy",
+   "filter",
+   "distinct"
+  ],
+  [
+   "object",
+   "sealed class",
+   "override",
+   "companion object"
+  ],
+  [
+   "flatMap",
+   "groupBy",
+   "map",
+   "drop"
+  ],
+  [
+   "companion object",
+   "object",
+   "open",
+   "override"
+  ],
+  [
+   "reified",
+   "launch",
+   "async",
+   "crossinline"
+  ],
+  [
+   "prevent nonlocal returns from an inline lambda",
+   "expose a hot observable current value",
+   "declare a covariant type parameter",
+   "declare a contravariant type parameter"
+  ],
+  [
+   "noinline",
+   "by lazy",
+   "launch",
+   "supervisorScope"
+  ],
+  [
+   "out",
+   "withContext",
+   "StateFlow",
+   "crossinline"
+  ],
+  [
+   "declare a contravariant type parameter",
+   "start work returning a Job",
+   "broadcast a configurable replay of events",
+   "prevent nonlocal returns from an inline lambda"
+  ],
+  [
+   "by lazy",
+   "reified",
+   "in",
+   "noinline"
+  ],
+  [
+   "withContext",
+   "out",
+   "reified",
+   "async"
+  ],
+  [
+   "return a Deferred result",
+   "run suspending work in another coroutine context",
+   "prevent nonlocal returns from an inline lambda",
+   "declare a contravariant type parameter"
+  ],
+  [
+   "launch",
+   "StateFlow",
+   "out",
+   "reified"
+  ],
+  [
+   "supervisorScope",
+   "withTimeout",
+   "out",
+   "async"
+  ],
+  [
+   "expose a hot observable current value",
+   "compute a property on first access",
+   "declare a covariant type parameter",
+   "cancel prior collector work for a newer emission"
+  ],
+  [
+   "SharedFlow",
+   "out",
+   "withContext",
+   "StateFlow"
+  ],
+  [
+   "collectLatest",
+   "by lazy",
+   "supervisorScope",
+   "withContext"
+  ],
+  [
+   "change execution context upstream of a flow operator",
+   "start work returning a Job",
+   "return a Deferred result",
+   "keep a lambda as a regular function value"
+  ],
+  [
+   "withTimeout",
+   "withContext",
+   "StateFlow",
+   "collectLatest"
+  ]
+ ],
+ [
+  [
+   "let",
+   "var",
+   "const"
+  ],
+  [
+   "?"
+  ],
+  [
+   "if let",
+   "force unwrap",
+   "import"
+  ],
+  [
+   "struct",
+   "enum",
+   "inout",
+   "extension"
+  ],
+  [
+   "enum",
+   "var",
+   "struct",
+   "try"
+  ],
+  [
+   "var",
+   "enum",
+   "defer",
+   "throws"
+  ],
+  [
+   "contains",
+   "flatMap",
+   "enumerated",
+   "suffix"
+  ],
+  [
+   "filter",
+   "enumerated",
+   "contains",
+   "map"
+  ],
+  [
+   "func",
+   "var",
+   "protocol",
+   "throws"
+  ],
+  [
+   "map",
+   "dropFirst",
+   "compactMap",
+   "prefix"
+  ],
+  [
+   "guard",
+   "Dictionary",
+   "unowned",
+   "MainActor"
+  ],
+  [
+   "Array",
+   "some",
+   "Dictionary",
+   "Hashable"
+  ],
+  [
+   "Set",
+   "withCheckedContinuation",
+   "guard",
+   "indirect"
+  ],
+  [
+   "Dictionary",
+   "unowned",
+   "actor",
+   "async let"
+  ],
+  [
+   "mutating",
+   "Sendable",
+   "actor",
+   "Set"
+  ],
+  [
+   "extension",
+   "enum",
+   "try",
+   "class"
+  ],
+  [
+   "flatMap",
+   "suffix",
+   "prefix",
+   "filter"
+  ],
+  [
+   "compactMap",
+   "map",
+   "enumerated",
+   "suffix"
+  ],
+  [
+   "suffix",
+   "sorted",
+   "reduce",
+   "map"
+  ],
+  [
+   "throws",
+   "enum",
+   "try",
+   "struct"
+  ],
+  [
+   "reduce",
+   "map",
+   "suffix",
+   "enumerated"
+  ],
+  [
+   "dropFirst",
+   "flatMap",
+   "map",
+   "enumerated"
+  ],
+  [
+   "enumerated",
+   "dropFirst",
+   "suffix",
+   "reduce"
+  ],
+  [
+   "protocol",
+   "class",
+   "throws",
+   "try"
+  ],
+  [
+   "inout",
+   "class",
+   "var",
+   "throws"
+  ],
+  [
+   "prefix",
+   "contains",
+   "map",
+   "reduce"
+  ],
+  [
+   "defer",
+   "var",
+   "protocol",
+   "func"
+  ],
+  [
+   "sorted",
+   "contains",
+   "reduce",
+   "suffix"
+  ],
+  [
+   "try",
+   "var",
+   "struct",
+   "enum"
+  ],
+  [
+   "class",
+   "extension",
+   "struct",
+   "inout"
+  ],
+  [
+   "weak",
+   "any",
+   "some",
+   "unowned"
+  ],
+  [
+   "avoid retaining a target expected to outlive access",
+   "avoid retaining a target and become nil after release",
+   "launch a scoped asynchronous child binding",
+   "manage a dynamic set of child tasks"
+  ],
+  [
+   "actor",
+   "MainActor",
+   "unowned",
+   "indirect"
+  ],
+  [
+   "MainActor",
+   "Hashable",
+   "Sendable",
+   "actor"
+  ],
+  [
+   "mark values safe to transfer across concurrency domains",
+   "avoid retaining a target and become nil after release",
+   "hide a single concrete return type behind a protocol",
+   "bridge a nonthrowing callback to async with misuse checks"
+  ],
+  [
+   "async let",
+   "weak",
+   "MainActor",
+   "Hashable"
+  ],
+  [
+   "TaskGroup",
+   "MainActor",
+   "unowned",
+   "indirect"
+  ],
+  [
+   "bridge a nonthrowing callback to async with misuse checks",
+   "isolate UI work to the main actor",
+   "manage a dynamic set of child tasks",
+   "launch a scoped asynchronous child binding"
+  ],
+  [
+   "associatedtype",
+   "indirect",
+   "actor",
+   "TaskGroup"
+  ],
+  [
+   "some",
+   "unowned",
+   "Sendable",
+   "indirect"
+  ],
+  [
+   "declare an explicit existential container",
+   "mark values safe to transfer across concurrency domains",
+   "support hashed collection membership",
+   "avoid retaining a target and become nil after release"
+  ],
+  [
+   "Codable",
+   "indirect",
+   "any",
+   "actor"
+  ],
+  [
+   "Equatable",
+   "Sendable",
+   "associatedtype",
+   "some"
+  ],
+  [
+   "support hashed collection membership",
+   "allow recursive enum payloads",
+   "launch a scoped asynchronous child binding",
+   "manage a dynamic set of child tasks"
+  ],
+  [
+   "indirect",
+   "associatedtype",
+   "some",
+   "Codable"
+  ]
+ ],
+ [
+  [
+   "unknown",
+   "any",
+   "never[]"
+  ],
+  [
+   "union"
+  ],
+  [
+   "During type checking",
+   "At every runtime call",
+   "Only in the database"
+  ],
+  [
+   "implements",
+   "satisfies",
+   "infer",
+   "as const"
+  ],
+  [
+   "any",
+   "as const",
+   "abstract",
+   "void"
+  ],
+  [
+   "interface",
+   "never",
+   "abstract",
+   "infer"
+  ],
+  [
+   "abstract",
+   "typeof",
+   "satisfies",
+   "infer"
+  ],
+  [
+   "satisfies",
+   "infer",
+   "any",
+   "abstract"
+  ],
+  [
+   "keyof",
+   "any",
+   "interface",
+   "void"
+  ],
+  [
+   "void",
+   "infer",
+   "typeof",
+   "keyof"
+  ],
+  [
+   "string",
+   "declaration merging",
+   "type",
+   "noUncheckedIndexedAccess"
+  ],
+  [
+   "boolean",
+   "type",
+   "type predicate",
+   "discriminated union"
+  ],
+  [
+   "tuple",
+   "ConstructorParameters<T>",
+   "noUncheckedIndexedAccess",
+   "declaration merging"
+  ],
+  [
+   "enum",
+   "ConstructorParameters<T>",
+   "declaration merging",
+   "conditional type"
+  ],
+  [
+   "type",
+   "NoInfer<T>",
+   "OmitThisParameter<T>",
+   "string"
+  ],
+  [
+   "Exclude<T,U>",
+   "Required<T>",
+   "NonNullable<T>",
+   "Pick<T,K>"
+  ],
+  [
+   "Partial<T>",
+   "Pick<T,K>",
+   "Extract<T,U>",
+   "Record<K,V>"
+  ],
+  [
+   "Omit<T,K>",
+   "NonNullable<T>",
+   "Partial<T>",
+   "Record<K,V>"
+  ],
+  [
+   "ReturnType<F>",
+   "NonNullable<T>",
+   "Readonly<T>",
+   "Omit<T,K>"
+  ],
+  [
+   "Readonly<T>",
+   "Record<K,V>",
+   "Pick<T,K>",
+   "Extract<T,U>"
+  ],
+  [
+   "Parameters<F>",
+   "Pick<T,K>",
+   "ReturnType<F>",
+   "Partial<T>"
+  ],
+  [
+   "typeof",
+   "abstract",
+   "never",
+   "any"
+  ],
+  [
+   "NonNullable<T>",
+   "Required<T>",
+   "Extract<T,U>",
+   "Omit<T,K>"
+  ],
+  [
+   "infer",
+   "satisfies",
+   "any",
+   "keyof"
+  ],
+  [
+   "never",
+   "any",
+   "typeof",
+   "interface"
+  ],
+  [
+   "as const",
+   "typeof",
+   "never",
+   "implements"
+  ],
+  [
+   "Record<K,V>",
+   "Omit<T,K>",
+   "Required<T>",
+   "Parameters<F>"
+  ],
+  [
+   "Pick<T,K>",
+   "Exclude<T,U>",
+   "Extract<T,U>",
+   "Omit<T,K>"
+  ],
+  [
+   "Required<T>",
+   "Omit<T,K>",
+   "NonNullable<T>",
+   "Record<K,V>"
+  ],
+  [
+   "Extract<T,U>",
+   "NonNullable<T>",
+   "Pick<T,K>",
+   "Exclude<T,U>"
+  ],
+  [
+   "Awaited<T>",
+   "exactOptionalPropertyTypes",
+   "mapped type",
+   "assertion signature"
+  ],
+  [
+   "extract the instance produced by a constructor",
+   "remove the explicit this parameter",
+   "narrow alternatives using a shared literal property",
+   "narrow after a function returns without throwing"
+  ],
+  [
+   "ConstructorParameters<T>",
+   "OmitThisParameter<T>",
+   "exactOptionalPropertyTypes",
+   "mapped type"
+  ],
+  [
+   "ThisParameterType<T>",
+   "InstanceType<T>",
+   "exactOptionalPropertyTypes",
+   "Awaited<T>"
+  ],
+  [
+   "remove the explicit this parameter",
+   "obtain a constructor argument tuple",
+   "distinguish absence from explicitly assigned undefined",
+   "choose a type using an extends test"
+  ],
+  [
+   "NoInfer<T>",
+   "Awaited<T>",
+   "mapped type",
+   "template literal type"
+  ],
+  [
+   "discriminated union",
+   "NoInfer<T>",
+   "template literal type",
+   "Awaited<T>"
+  ],
+  [
+   "transform every key of a type",
+   "narrow alternatives using a shared literal property",
+   "declare a custom boolean narrowing function",
+   "block inference from a particular position"
+  ],
+  [
+   "conditional type",
+   "OmitThisParameter<T>",
+   "ConstructorParameters<T>",
+   "Awaited<T>"
+  ],
+  [
+   "template literal type",
+   "exactOptionalPropertyTypes",
+   "noUncheckedIndexedAccess",
+   "mapped type"
+  ],
+  [
+   "declare a custom boolean narrowing function",
+   "extract the instance produced by a constructor",
+   "obtain a constructor argument tuple",
+   "extract an explicit this parameter"
+  ],
+  [
+   "assertion signature",
+   "ThisParameterType<T>",
+   "conditional type",
+   "template literal type"
+  ],
+  [
+   "declaration merging",
+   "conditional type",
+   "Awaited<T>",
+   "mapped type"
+  ],
+  [
+   "distinguish absence from explicitly assigned undefined",
+   "recursively unwrap promise-like types",
+   "narrow alternatives using a shared literal property",
+   "transform every key of a type"
+  ],
+  [
+   "noUncheckedIndexedAccess",
+   "ThisParameterType<T>",
+   "InstanceType<T>",
+   "OmitThisParameter<T>"
+  ]
+ ],
+ [
+  [
+   "main",
+   "aside",
+   "footer"
+  ],
+  [
+   "for"
+  ],
+  [
+   "An empty string",
+   "The filename",
+   "A full paragraph"
+  ],
+  [
+   "target",
+   "href",
+   "readonly",
+   "pattern"
+  ],
+  [
+   "required",
+   "multiple",
+   "pattern",
+   "disabled"
+  ],
+  [
+   "placeholder",
+   "disabled",
+   "readonly",
+   "loading"
+  ],
+  [
+   "fieldset",
+   "summary",
+   "time",
+   "figcaption"
+  ],
+  [
+   "nav",
+   "label",
+   "legend",
+   "figcaption"
+  ],
+  [
+   "href",
+   "multiple",
+   "pattern",
+   "src"
+  ],
+  [
+   "label",
+   "article",
+   "time",
+   "figcaption"
+  ],
+  [
+   "h1",
+   "inert",
+   "preload",
+   "lang"
+  ],
+  [
+   "ol",
+   "lang",
+   "preload",
+   "aria-describedby"
+  ],
+  [
+   "th",
+   "inert",
+   "button",
+   "template"
+  ],
+  [
+   "lang",
+   "scope",
+   "template",
+   "picture"
+  ],
+  [
+   "button",
+   "template",
+   "defer",
+   "picture"
+  ],
+  [
+   "details",
+   "article",
+   "label",
+   "summary"
+  ],
+  [
+   "pattern",
+   "required",
+   "loading",
+   "src"
+  ],
+  [
+   "legend",
+   "figcaption",
+   "figure",
+   "aside"
+  ],
+  [
+   "summary",
+   "fieldset",
+   "figcaption",
+   "aside"
+  ],
+  [
+   "disabled",
+   "required",
+   "multiple",
+   "href"
+  ],
+  [
+   "readonly",
+   "target",
+   "placeholder",
+   "name"
+  ],
+  [
+   "multiple",
+   "name",
+   "src",
+   "readonly"
+  ],
+  [
+   "time",
+   "aside",
+   "nav",
+   "figure"
+  ],
+  [
+   "aside",
+   "figure",
+   "fieldset",
+   "summary"
+  ],
+  [
+   "loading",
+   "pattern",
+   "target",
+   "multiple"
+  ],
+  [
+   "name",
+   "loading",
+   "placeholder",
+   "href"
+  ],
+  [
+   "src",
+   "disabled",
+   "pattern",
+   "target"
+  ],
+  [
+   "article",
+   "nav",
+   "summary",
+   "time"
+  ],
+  [
+   "figcaption",
+   "nav",
+   "figure",
+   "time"
+  ],
+  [
+   "figure",
+   "aside",
+   "label",
+   "article"
+  ],
+  [
+   "srcset",
+   "slot",
+   "referrerpolicy",
+   "template"
+  ],
+  [
+   "describe expected image slot widths",
+   "run a classic external script as soon as ready",
+   "fetch a current page resource early",
+   "exclude a subtree from focus and interaction"
+  ],
+  [
+   "picture",
+   "srcset",
+   "noopener",
+   "sizes"
+  ],
+  [
+   "preload",
+   "slot",
+   "preconnect",
+   "scope"
+  ],
+  [
+   "establish an early connection to an origin",
+   "restrict an embedded frame",
+   "store inert markup for later cloning",
+   "associate extended descriptive text by ID"
+  ],
+  [
+   "defer",
+   "sizes",
+   "async",
+   "srcset"
+  ],
+  [
+   "async",
+   "inert",
+   "preload",
+   "picture"
+  ],
+  [
+   "restrict an embedded frame",
+   "prevent a new window accessing its opener",
+   "establish an early connection to an origin",
+   "store inert markup for later cloning"
+  ],
+  [
+   "referrerpolicy",
+   "sizes",
+   "scope",
+   "aria-describedby"
+  ],
+  [
+   "noopener",
+   "picture",
+   "aria-describedby",
+   "sandbox"
+  ],
+  [
+   "exclude a subtree from focus and interaction",
+   "fetch a current page resource early",
+   "run classic scripts in document order after parsing",
+   "offer art direction using media conditions"
+  ],
+  [
+   "aria-describedby",
+   "template",
+   "defer",
+   "async"
+  ],
+  [
+   "scope",
+   "referrerpolicy",
+   "picture",
+   "sandbox"
+  ],
+  [
+   "store inert markup for later cloning",
+   "run classic scripts in document order after parsing",
+   "establish an early connection to an origin",
+   "prevent a new window accessing its opener"
+  ],
+  [
+   "slot",
+   "noopener",
+   "preload",
+   "template"
+  ]
+ ],
+ [
+  [
+   "#card",
+   ".card",
+   "div"
+  ],
+  [
+   "flex"
+  ],
+  [
+   "border-box",
+   "content-box",
+   "margin-box"
+  ],
+  [
+   "opacity",
+   "object-fit",
+   "z-index",
+   "transition"
+  ],
+  [
+   "letter-spacing",
+   "z-index",
+   "padding",
+   "transition"
+  ],
+  [
+   "border-radius",
+   "line-height",
+   "transition",
+   "z-index"
+  ],
+  [
+   "padding",
+   "z-index",
+   "letter-spacing",
+   "overflow"
+  ],
+  [
+   "flex-wrap",
+   "justify-content",
+   "grid-template-columns",
+   "align-self"
+  ],
+  [
+   "line-height",
+   "transition",
+   "overflow",
+   "object-fit"
+  ],
+  [
+   "margin",
+   "letter-spacing",
+   "border-radius",
+   "opacity"
+  ],
+  [
+   "background-color",
+   ":has()",
+   "position",
+   ":where()"
+  ],
+  [
+   "display",
+   "clamp()",
+   "background-color",
+   ":where()"
+  ],
+  [
+   "font-weight",
+   ":where()",
+   "contain",
+   "@layer"
+  ],
+  [
+   "text-align",
+   "subgrid",
+   "font-weight",
+   "container-type"
+  ],
+  [
+   "position",
+   "@layer",
+   "container-type",
+   ":has()"
+  ],
+  [
+   "flex-grow",
+   "flex-shrink",
+   "order",
+   "gap"
+  ],
+  [
+   "grid-template-columns",
+   "flex-direction",
+   "order",
+   "flex-shrink"
+  ],
+  [
+   "transition",
+   "letter-spacing",
+   "padding",
+   "z-index"
+  ],
+  [
+   "object-fit",
+   "letter-spacing",
+   "overflow",
+   "transform"
+  ],
+  [
+   "flex-shrink",
+   "flex-direction",
+   "grid-template-columns",
+   "flex-wrap"
+  ],
+  [
+   "grid-column",
+   "justify-content",
+   "order",
+   "flex-wrap"
+  ],
+  [
+   "align-items",
+   "order",
+   "align-self",
+   "flex-shrink"
+  ],
+  [
+   "order",
+   "flex-shrink",
+   "justify-content",
+   "grid-column"
+  ],
+  [
+   "overflow",
+   "opacity",
+   "transition",
+   "z-index"
+  ],
+  [
+   "flex-direction",
+   "order",
+   "justify-content",
+   "gap"
+  ],
+  [
+   "justify-content",
+   "gap",
+   "grid-column",
+   "flex-grow"
+  ],
+  [
+   "gap",
+   "align-items",
+   "flex-shrink",
+   "grid-template-columns"
+  ],
+  [
+   "align-self",
+   "flex-shrink",
+   "gap",
+   "grid-template-columns"
+  ],
+  [
+   "z-index",
+   "line-height",
+   "opacity",
+   "object-fit"
+  ],
+  [
+   "transform",
+   "letter-spacing",
+   "z-index",
+   "margin"
+  ],
+  [
+   "isolation",
+   ":where()",
+   "prefers-reduced-motion",
+   "clamp()"
+  ],
+  [
+   "limit layout and paint effects to a subtree",
+   "force a stacking context with isolate",
+   "supply a preferred width to height ratio",
+   "bound a fluid value between two extremes"
+  ],
+  [
+   "container-type",
+   "scroll-snap-type",
+   "prefers-reduced-motion",
+   ":where()"
+  ],
+  [
+   "@layer",
+   "prefers-reduced-motion",
+   "pointer-events",
+   "contain"
+  ],
+  [
+   "group selectors with zero specificity",
+   "prevent scroll chaining to ancestors",
+   "control cascade precedence among named groups",
+   "force a stacking context with isolate"
+  ],
+  [
+   ":has()",
+   "subgrid",
+   "container-type",
+   "prefers-reduced-motion"
+  ],
+  [
+   "minmax()",
+   ":has()",
+   "overscroll-behavior",
+   "@layer"
+  ],
+  [
+   "bound a fluid value between two extremes",
+   "detect a request for less animation",
+   "prevent scroll chaining to ancestors",
+   "inherit parent grid tracks on an axis"
+  ],
+  [
+   "subgrid",
+   "container-type",
+   "aspect-ratio",
+   "contain"
+  ],
+  [
+   "aspect-ratio",
+   "scroll-snap-type",
+   ":where()",
+   "minmax()"
+  ],
+  [
+   "define snapping behavior on a scroll container",
+   "inherit parent grid tracks on an axis",
+   "bound a fluid value between two extremes",
+   "supply a preferred width to height ratio"
+  ],
+  [
+   "will-change",
+   "container-type",
+   "contain",
+   ":where()"
+  ],
+  [
+   "prefers-reduced-motion",
+   "pointer-events",
+   ":has()",
+   "overscroll-behavior"
+  ],
+  [
+   "exclude an element from pointer targeting",
+   "bound a fluid value between two extremes",
+   "force a stacking context with isolate",
+   "prevent scroll chaining to ancestors"
+  ],
+  [
+   "overscroll-behavior",
+   "will-change",
+   "scroll-snap-type",
+   "@layer"
+  ]
+ ],
+ [
+  [
+   "A long synchronous loop",
+   "An idle timer",
+   "A pending socket read"
+  ],
+  [
+   "require"
+  ],
+  [
+   "process.stdin",
+   "process.version",
+   "process.env",
+   "process.stdout"
+  ],
+  [
+   "process.platform",
+   "process.argv",
+   "process.stderr",
+   "process.cwd()"
+  ],
+  [
+   "process.cwd()",
+   "process.version",
+   "process.pid",
+   "process.argv"
+  ],
+  [
+   "process.argv",
+   "process.env",
+   "process.stderr",
+   "process.exitCode"
+  ],
+  [
+   "process.env",
+   "process.pid",
+   "process.version",
+   "process.cwd()"
+  ],
+  [
+   "process.version",
+   "process.stdout",
+   "process.env",
+   "process.uptime()"
+  ],
+  [
+   "node:events",
+   "node:stream",
+   "node:path",
+   "node:worker_threads"
+  ],
+  [
+   "process.stdout",
+   "process.exitCode",
+   "process.argv",
+   "process.pid"
+  ],
+  [
+   "npm init",
+   "require.resolve",
+   "AsyncLocalStorage",
+   "child_process.spawn"
+  ],
+  [
+   "npm ci",
+   "AsyncLocalStorage",
+   "Buffer",
+   "npm run"
+  ],
+  [
+   "module.exports",
+   "Buffer",
+   "drain",
+   "process.nextTick"
+  ],
+  [
+   "npm run",
+   "EventEmitter.once",
+   "Buffer",
+   "npm ci"
+  ],
+  [
+   "Buffer",
+   "process.nextTick",
+   "EventEmitter.once",
+   "npm ci"
+  ],
+  [
+   "fs.promises.readFile",
+   "fs.readFileSync",
+   "JSON.parse"
+  ],
+  [
+   "process.uptime()",
+   "process.pid",
+   "process.stdout",
+   "process.stdin"
+  ],
+  [
+   "node:child_process",
+   "node:worker_threads",
+   "node:stream",
+   "node:os"
+  ],
+  [
+   "node:worker_threads",
+   "node:stream",
+   "node:path",
+   "node:url"
+  ],
+  [
+   "node:stream",
+   "node:path",
+   "node:os",
+   "node:worker_threads"
+  ],
+  [
+   "node:os",
+   "node:stream",
+   "node:url",
+   "node:events"
+  ],
+  [
+   "process.exitCode",
+   "process.stderr",
+   "process.env",
+   "process.pid"
+  ],
+  [
+   "node:assert",
+   "node:fs",
+   "node:events",
+   "node:path"
+  ],
+  [
+   "process.stderr",
+   "process.exitCode",
+   "process.uptime()",
+   "process.pid"
+  ],
+  [
+   "node:fs",
+   "node:url",
+   "node:http",
+   "node:child_process"
+  ],
+  [
+   "node:zlib",
+   "node:stream",
+   "node:events",
+   "node:assert"
+  ],
+  [
+   "node:path",
+   "node:events",
+   "node:fs",
+   "node:stream"
+  ],
+  [
+   "node:url",
+   "node:zlib",
+   "node:path",
+   "node:stream"
+  ],
+  [
+   "node:http",
+   "node:os",
+   "node:zlib",
+   "node:assert"
+  ],
+  [
+   "process.pid",
+   "process.stderr",
+   "process.stdin",
+   "process.stdout"
+  ],
+  [
+   "setImmediate",
+   "require.resolve",
+   "cluster",
+   "stream.pipeline"
+  ],
+  [
+   "enqueue work before the event loop continues",
+   "resume writes after a stream signaled backpressure",
+   "subscribe for just the first emission",
+   "connect streams with error propagation"
+  ],
+  [
+   "stream.pipeline",
+   "child_process.spawn",
+   "require.resolve",
+   "worker_threads"
+  ],
+  [
+   "drain",
+   "child_process.execFile",
+   "AbortSignal.timeout",
+   "highWaterMark"
+  ],
+  [
+   "configure a stream buffering threshold",
+   "connect streams with error propagation",
+   "let a timer stop keeping the process alive",
+   "schedule a callback in the check phase"
+  ],
+  [
+   "AsyncLocalStorage",
+   "worker_threads",
+   "setImmediate",
+   "cluster"
+  ],
+  [
+   "EventEmitter.once",
+   "unref",
+   "highWaterMark",
+   "require.resolve"
+  ],
+  [
+   "parallelize CPU work in the same process",
+   "create a signal that aborts after a delay",
+   "run an executable directly with buffered output by default",
+   "restrict public package entry points"
+  ],
+  [
+   "cluster",
+   "worker_threads",
+   "highWaterMark",
+   "unref"
+  ],
+  [
+   "child_process.spawn",
+   "setImmediate",
+   "worker_threads",
+   "require.resolve"
+  ],
+  [
+   "run an executable directly with buffered output by default",
+   "launch a process with streaming output",
+   "subscribe for just the first emission",
+   "schedule a callback in the check phase"
+  ],
+  [
+   "AbortSignal.timeout",
+   "unref",
+   "cluster",
+   "child_process.spawn"
+  ],
+  [
+   "unref",
+   "EventEmitter.once",
+   "child_process.execFile",
+   "stream.pipeline"
+  ],
+  [
+   "locate a CommonJS module without executing it",
+   "create a signal that aborts after a delay",
+   "parallelize CPU work in the same process",
+   "launch a process with streaming output"
+  ],
+  [
+   "exports field",
+   "process.nextTick",
+   "stream.pipeline",
+   "setImmediate"
+  ]
+ ],
+ [
+  [
+   "git diff",
+   "git log",
+   "git branch"
+  ],
+  [
+   "add"
+  ],
+  [
+   "merge",
+   "status",
+   "show"
+  ],
+  [
+   "git status",
+   "git clone",
+   "git blame",
+   "git push"
+  ],
+  [
+   "git clone",
+   "git stash",
+   "git commit",
+   "git fetch"
+  ],
+  [
+   "git fetch",
+   "git init",
+   "git revert",
+   "git status"
+  ],
+  [
+   "git init",
+   "git fetch",
+   "git status",
+   "git stash"
+  ],
+  [
+   "git push",
+   "git clone",
+   "git log",
+   "git revert"
+  ],
+  [
+   "git commit",
+   "git revert",
+   "git blame",
+   "git clone"
+  ],
+  [
+   "git log",
+   "git pull",
+   "git status",
+   "git fetch"
+  ],
+  [
+   "git show",
+   "git sparse-checkout",
+   "git reset --mixed",
+   "git commit --fixup"
+  ],
+  [
+   "git restore",
+   "git worktree",
+   "git merge --abort",
+   "git commit --fixup"
+  ],
+  [
+   "git branch",
+   "git rerere",
+   "git worktree",
+   "git show"
+  ],
+  [
+   "git switch",
+   "git rerere",
+   "git rebase -i",
+   "git merge --no-ff"
+  ],
+  [
+   "git mv",
+   "git branch",
+   "git merge-base",
+   "git switch"
+  ],
+  [
+   "git stash",
+   "git blame",
+   "git fetch",
+   "git push"
+  ],
+  [
+   "git pull",
+   "git fetch",
+   "git log",
+   "git clone"
+  ],
+  [
+   "git cherry-pick",
+   "git diff --staged",
+   "git branch -d",
+   "git switch -c"
+  ],
+  [
+   "git remote -v",
+   "git bisect",
+   "git commit --amend",
+   "git tag -a"
+  ],
+  [
+   "git commit --amend",
+   "git bisect",
+   "git switch -c",
+   "git diff --staged"
+  ],
+  [
+   "git branch -d",
+   "git diff --staged",
+   "git reflog",
+   "git bisect"
+  ],
+  [
+   "git diff --staged",
+   "git commit --amend",
+   "git branch -d",
+   "git cherry-pick"
+  ],
+  [
+   "git tag -a",
+   "git diff --staged",
+   "git commit --amend",
+   "git switch -c"
+  ],
+  [
+   "git rebase",
+   "git reflog",
+   "git commit --amend",
+   "git bisect"
+  ],
+  [
+   "git rm --cached",
+   "git bisect",
+   "git switch -c",
+   "git diff --staged"
+  ],
+  [
+   "git reflog",
+   "git cherry-pick",
+   "git remote -v",
+   "git rebase"
+  ],
+  [
+   "git switch -c",
+   "git tag -a",
+   "git bisect",
+   "git cherry-pick"
+  ],
+  [
+   "git bisect",
+   "git rebase",
+   "git switch -c",
+   "git commit --amend"
+  ],
+  [
+   "git blame",
+   "git stash",
+   "git pull",
+   "git clone"
+  ],
+  [
+   "git revert",
+   "git init",
+   "git stash",
+   "git clone"
+  ],
+  [
+   "git worktree",
+   "git sparse-checkout",
+   "git cat-file",
+   "git clean -n"
+  ],
+  [
+   "reuse a recorded conflict resolution",
+   "reset the index while retaining working files",
+   "move HEAD while preserving the index and working tree",
+   "preview removable untracked files"
+  ],
+  [
+   "git rebase -i",
+   "git reset --mixed",
+   "git merge-base",
+   "git push --force-with-lease"
+  ],
+  [
+   "git reset --soft",
+   "git rev-parse",
+   "git push --force-with-lease",
+   "git merge --abort"
+  ],
+  [
+   "reset the index while retaining working files",
+   "cancel an in-progress merge",
+   "reorder commits interactively",
+   "preview removable untracked files"
+  ],
+  [
+   "git merge --no-ff",
+   "git range-diff",
+   "git reset --mixed",
+   "git push --force-with-lease"
+  ],
+  [
+   "git merge --abort",
+   "git reset --soft",
+   "git rebase -i",
+   "git rerere"
+  ],
+  [
+   "protect an expected remote tip when rewriting history",
+   "limit which tracked paths populate the working tree",
+   "reorder commits interactively",
+   "reuse a recorded conflict resolution"
+  ],
+  [
+   "git range-diff",
+   "git commit --fixup",
+   "git reset --soft",
+   "git sparse-checkout"
+  ],
+  [
+   "git rev-parse",
+   "git rerere",
+   "git worktree",
+   "git range-diff"
+  ],
+  [
+   "inspect a raw Git object",
+   "add a second checkout sharing repository objects",
+   "protect an expected remote tip when rewriting history",
+   "resolve a revision to an object ID"
+  ],
+  [
+   "git merge-base",
+   "git worktree",
+   "git merge --no-ff",
+   "git reset --soft"
+  ],
+  [
+   "git sparse-checkout",
+   "git range-diff",
+   "git rerere",
+   "git merge --no-ff"
+  ],
+  [
+   "preview removable untracked files",
+   "move HEAD while preserving the index and working tree",
+   "prepare a correction for autosquash",
+   "force a merge commit instead of a fast forward"
+  ],
+  [
+   "git commit --fixup",
+   "git range-diff",
+   "git rev-parse",
+   "git cat-file"
+  ]
+ ],
+ [
+  [
+   "Queue",
+   "Stack",
+   "Max heap"
+  ],
+  [
+   "11"
+  ],
+  [
+   "Binary search",
+   "Linear search",
+   "Breadth-first search"
+  ],
+  [
+   "Hash table",
+   "Trie",
+   "Segment tree",
+   "Stack"
+  ],
+  [
+   "Min heap",
+   "Adjacency matrix",
+   "Disjoint set",
+   "Trie"
+  ],
+  [
+   "Deque",
+   "Stack",
+   "Segment tree",
+   "Circular buffer"
+  ],
+  [
+   "Stack",
+   "Circular buffer",
+   "Doubly linked list",
+   "Hash table"
+  ],
+  [
+   "Selection sort",
+   "Insertion sort",
+   "Prim",
+   "Bellman-Ford"
+  ],
+  [
+   "Breadth-first search",
+   "Quicksort",
+   "Insertion sort",
+   "Bellman-Ford"
+  ],
+  [
+   "Insertion sort",
+   "Dijkstra",
+   "Kruskal",
+   "Topological sort"
+  ],
+  [
+   "Array",
+   "Linked list",
+   "Max heap",
+   "Tarjan SCC"
+  ],
+  [
+   "Linked list",
+   "B+ tree",
+   "Set",
+   "Suffix array"
+  ],
+  [
+   "Binary search tree",
+   "Skip list",
+   "Path compression",
+   "Monotonic stack"
+  ],
+  [
+   "Max heap",
+   "Monotonic stack",
+   "Kahn algorithm",
+   "Linked list"
+  ],
+  [
+   "Set",
+   "Binary search tree",
+   "LRU cache",
+   "Kahn algorithm"
+  ],
+  [
+   "Depth-first search",
+   "Topological sort",
+   "Merge sort",
+   "Quicksort"
+  ],
+  [
+   "Prim",
+   "Selection sort",
+   "Dijkstra",
+   "Bellman-Ford"
+  ],
+  [
+   "Segment tree",
+   "Hash table",
+   "Doubly linked list",
+   "Adjacency matrix"
+  ],
+  [
+   "Kruskal",
+   "Dijkstra",
+   "Bellman-Ford",
+   "Merge sort"
+  ],
+  [
+   "Merge sort",
+   "Insertion sort",
+   "Prim",
+   "Bellman-Ford"
+  ],
+  [
+   "AVL tree",
+   "Trie",
+   "Circular buffer",
+   "Deque"
+  ],
+  [
+   "Adjacency matrix",
+   "Circular buffer",
+   "Disjoint set",
+   "Doubly linked list"
+  ],
+  [
+   "Trie",
+   "Stack",
+   "Doubly linked list",
+   "Hash table"
+  ],
+  [
+   "Dijkstra",
+   "Topological sort",
+   "Quicksort",
+   "Insertion sort"
+  ],
+  [
+   "Topological sort",
+   "Depth-first search",
+   "Bellman-Ford",
+   "Prim"
+  ],
+  [
+   "Bellman-Ford",
+   "Prim",
+   "Dijkstra",
+   "Topological sort"
+  ],
+  [
+   "Doubly linked list",
+   "Segment tree",
+   "Circular buffer",
+   "Deque"
+  ],
+  [
+   "Quicksort",
+   "Topological sort",
+   "Bellman-Ford",
+   "Kruskal"
+  ],
+  [
+   "Disjoint set",
+   "Doubly linked list",
+   "Deque",
+   "Min heap"
+  ],
+  [
+   "Circular buffer",
+   "Segment tree",
+   "Disjoint set",
+   "Doubly linked list"
+  ],
+  [
+   "Fenwick tree",
+   "Path compression",
+   "Lazy propagation",
+   "Tarjan SCC"
+  ],
+  [
+   "answer static range minima with overlapping power of two blocks",
+   "store records at linked leaves for range scans",
+   "order a DAG by removing zero-indegree vertices",
+   "flatten parent chains during union-find lookup"
+  ],
+  [
+   "Lazy propagation",
+   "LRU cache",
+   "Monotonic stack",
+   "Bloom filter"
+  ],
+  [
+   "Path compression",
+   "LRU cache",
+   "Huffman coding",
+   "Monotonic stack"
+  ],
+  [
+   "order a DAG by removing zero-indegree vertices",
+   "find next greater elements in linear time",
+   "avoid rechecking matched characters using prefix lengths",
+   "evict the entry unused for the longest time"
+  ],
+  [
+   "Tarjan SCC",
+   "Huffman coding",
+   "Skip list",
+   "Lazy propagation"
+  ],
+  [
+   "Floyd-Warshall",
+   "Tarjan SCC",
+   "KMP",
+   "Path compression"
+  ],
+  [
+   "avoid rechecking matched characters using prefix lengths",
+   "find next greater elements in linear time",
+   "flatten parent chains during union-find lookup",
+   "store sorted starting positions of string suffixes"
+  ],
+  [
+   "Monotonic stack",
+   "Kahn algorithm",
+   "Suffix array",
+   "LRU cache"
+  ],
+  [
+   "Bloom filter",
+   "Kahn algorithm",
+   "Suffix array",
+   "Fenwick tree"
+  ],
+  [
+   "accelerate ordered search using randomized layers",
+   "answer static range minima with overlapping power of two blocks",
+   "store sorted starting positions of string suffixes",
+   "evict the entry unused for the longest time"
+  ],
+  [
+   "Suffix array",
+   "Huffman coding",
+   "Tarjan SCC",
+   "Kahn algorithm"
+  ],
+  [
+   "B+ tree",
+   "LRU cache",
+   "Fenwick tree",
+   "Tarjan SCC"
+  ],
+  [
+   "evict the entry unused for the longest time",
+   "store sorted starting positions of string suffixes",
+   "find next greater elements in linear time",
+   "compute all pair distances by allowing intermediate vertices"
+  ],
+  [
+   "Huffman coding",
+   "Path compression",
+   "Skip list",
+   "Sparse table"
+  ]
+ ],
+ [
+  [
+   "Foreign key",
+   "View",
+   "Sort order"
+  ],
+  [
+   "ROLLBACK"
+  ],
+  [
+   "Atomicity",
+   "Durability",
+   "Isolation"
+  ],
+  [
+   "NOT NULL",
+   "Surrogate key",
+   "View",
+   "CHECK"
+  ],
+  [
+   "Composite key",
+   "DEFAULT",
+   "NOT NULL",
+   "Surrogate key"
+  ],
+  [
+   "DEFAULT",
+   "NOT NULL",
+   "Composite key",
+   "Schema"
+  ],
+  [
+   "Index",
+   "DEFAULT",
+   "Primary key",
+   "Schema"
+  ],
+  [
+   "COMMIT",
+   "Dirty read",
+   "Non-repeatable read",
+   "BCNF"
+  ],
+  [
+   "Schema",
+   "CHECK",
+   "Candidate key",
+   "View"
+  ],
+  [
+   "Primary key",
+   "Composite key",
+   "NOT NULL",
+   "Trigger"
+  ],
+  [
+   "One-to-many",
+   "Fourth normal form",
+   "Hash partitioning",
+   "Bitmap index"
+  ],
+  [
+   "Junction table",
+   "Bitmap index",
+   "Optimistic concurrency",
+   "Fourth normal form"
+  ],
+  [
+   "First normal form",
+   "Covering index",
+   "Optimistic concurrency",
+   "MVCC"
+  ],
+  [
+   "Unique constraint",
+   "Fourth normal form",
+   "MVCC",
+   "Covering index"
+  ],
+  [
+   "Cascade delete",
+   "Strict two-phase locking",
+   "Write skew",
+   "Covering index"
+  ],
+  [
+   "BCNF",
+   "Consistency",
+   "SAVEPOINT",
+   "Non-repeatable read"
+  ],
+  [
+   "Durability",
+   "Dirty read",
+   "BCNF",
+   "Consistency"
+  ],
+  [
+   "SAVEPOINT",
+   "Second normal form",
+   "Isolation",
+   "Dirty read"
+  ],
+  [
+   "Non-repeatable read",
+   "Phantom read",
+   "BCNF",
+   "COMMIT"
+  ],
+  [
+   "CHECK",
+   "NOT NULL",
+   "View",
+   "Schema"
+  ],
+  [
+   "Candidate key",
+   "View",
+   "NOT NULL",
+   "Trigger"
+  ],
+  [
+   "Second normal form",
+   "Dirty read",
+   "Deadlock",
+   "Consistency"
+  ],
+  [
+   "Dirty read",
+   "Non-repeatable read",
+   "COMMIT",
+   "Isolation"
+  ],
+  [
+   "Trigger",
+   "Schema",
+   "Surrogate key",
+   "NOT NULL"
+  ],
+  [
+   "Surrogate key",
+   "Trigger",
+   "Candidate key",
+   "Index"
+  ],
+  [
+   "Isolation",
+   "COMMIT",
+   "Dirty read",
+   "BCNF"
+  ],
+  [
+   "Deadlock",
+   "SAVEPOINT",
+   "Isolation",
+   "Non-repeatable read"
+  ],
+  [
+   "Consistency",
+   "Durability",
+   "Deadlock",
+   "Isolation"
+  ],
+  [
+   "Phantom read",
+   "Dirty read",
+   "Isolation",
+   "Deadlock"
+  ],
+  [
+   "View",
+   "DEFAULT",
+   "Primary key",
+   "NOT NULL"
+  ],
+  [
+   "MVCC",
+   "Hash partitioning",
+   "Lost update",
+   "Write-ahead logging"
+  ],
+  [
+   "persist log records before corresponding dirty pages",
+   "serve snapshots from multiple row versions",
+   "violate a shared invariant by updating disjoint rows",
+   "answer a query using only indexed columns"
+  ],
+  [
+   "Two-phase commit",
+   "Write-ahead logging",
+   "MVCC",
+   "Hash partitioning"
+  ],
+  [
+   "Strict two-phase locking",
+   "Serializable",
+   "Fourth normal form",
+   "Write skew"
+  ],
+  [
+   "guarantee equivalence to some serial execution",
+   "split records by ordered boundary values",
+   "overwrite a concurrent update using stale data",
+   "persist a derived query result for refresh"
+  ],
+  [
+   "Write skew",
+   "Bitmap index",
+   "Serializable",
+   "MVCC"
+  ],
+  [
+   "Lost update",
+   "Lock escalation",
+   "Fourth normal form",
+   "Materialized view"
+  ],
+  [
+   "check a version before committing a write",
+   "guarantee equivalence to some serial execution",
+   "encode matches as bit vectors",
+   "hold exclusive locks through transaction end"
+  ],
+  [
+   "Lock escalation",
+   "Serializable",
+   "Hash partitioning",
+   "MVCC"
+  ],
+  [
+   "Covering index",
+   "MVCC",
+   "Optimistic concurrency",
+   "Hash partitioning"
+  ],
+  [
+   "encode matches as bit vectors",
+   "answer a query using only indexed columns",
+   "serve snapshots from multiple row versions",
+   "persist a derived query result for refresh"
+  ],
+  [
+   "Hash partitioning",
+   "Lock escalation",
+   "Strict two-phase locking",
+   "Materialized view"
+  ],
+  [
+   "Range partitioning",
+   "Write skew",
+   "Materialized view",
+   "Optimistic concurrency"
+  ],
+  [
+   "persist a derived query result for refresh",
+   "eliminate nontrivial multivalued dependencies on non-superkeys",
+   "coordinate distributed prepare and commit votes",
+   "split records by ordered boundary values"
+  ],
+  [
+   "Fourth normal form",
+   "Serializable",
+   "Materialized view",
+   "Lock escalation"
+  ]
+ ],
+ [
+  [
+   "Round robin",
+   "First come first served",
+   "Non-preemptive shortest job first"
+  ],
+  [
+   "4"
+  ],
+  [
+   "Bootloader",
+   "Page table",
+   "Counting semaphore",
+   "Program counter"
+  ],
+  [
+   "Pipe",
+   "Inode",
+   "Barrier",
+   "Program counter"
+  ],
+  [
+   "Context switch",
+   "Thrashing",
+   "Page fault",
+   "Preemption"
+  ],
+  [
+   "System call",
+   "Copy on write",
+   "Aging",
+   "Spooling"
+  ],
+  [
+   "Interrupt",
+   "Page fault",
+   "System call",
+   "Thrashing"
+  ],
+  [
+   "Ready queue",
+   "Program counter",
+   "Barrier",
+   "Dispatcher"
+  ],
+  [
+   "Page fault",
+   "Copy on write",
+   "Context switch",
+   "Fragmentation"
+  ],
+  [
+   "Program counter",
+   "Ready queue",
+   "Mutex",
+   "Page table"
+  ],
+  [
+   "Process",
+   "DMA",
+   "Demand paging",
+   "Zombie process"
+  ],
+  [
+   "Thread",
+   "Banker algorithm",
+   "Shell",
+   "NUMA affinity"
+  ],
+  [
+   "Kernel",
+   "NUMA affinity",
+   "Spinlock",
+   "Journaling"
+  ],
+  [
+   "Shell",
+   "Demand paging",
+   "Kernel",
+   "NUMA affinity"
+  ],
+  [
+   "File descriptor",
+   "Futex",
+   "Journaling",
+   "Shell"
+  ],
+  [
+   "Deadlock",
+   "Context switch",
+   "Cache hit"
+  ],
+  [
+   "TLB",
+   "Barrier",
+   "Page table",
+   "Counting semaphore"
+  ],
+  [
+   "Inode",
+   "Counting semaphore",
+   "Pipe",
+   "Ready queue"
+  ],
+  [
+   "Aging",
+   "Fragmentation",
+   "Context switch",
+   "System call"
+  ],
+  [
+   "Dispatcher",
+   "Mutex",
+   "Ready queue",
+   "TLB"
+  ],
+  [
+   "Spooling",
+   "System call",
+   "Page fault",
+   "Aging"
+  ],
+  [
+   "Barrier",
+   "Inode",
+   "Dispatcher",
+   "Counting semaphore"
+  ],
+  [
+   "Starvation",
+   "System call",
+   "Spooling",
+   "Interrupt"
+  ],
+  [
+   "Copy on write",
+   "Context switch",
+   "System call",
+   "Spooling"
+  ],
+  [
+   "Page table",
+   "Barrier",
+   "Inode",
+   "Program counter"
+  ],
+  [
+   "Mutex",
+   "Ready queue",
+   "Barrier",
+   "Program counter"
+  ],
+  [
+   "Fragmentation",
+   "Aging",
+   "System call",
+   "Preemption"
+  ],
+  [
+   "Thrashing",
+   "Preemption",
+   "Page fault",
+   "Fragmentation"
+  ],
+  [
+   "Preemption",
+   "Aging",
+   "System call",
+   "Thrashing"
+  ],
+  [
+   "Counting semaphore",
+   "Program counter",
+   "Bootloader",
+   "Mutex"
+  ],
+  [
+   "Priority inheritance",
+   "Banker algorithm",
+   "NUMA affinity",
+   "Clock algorithm"
+  ],
+  [
+   "check safe resource allocation sequences",
+   "load a page only upon access",
+   "survive a parent that exits first",
+   "keep tasks near local memory banks"
+  ],
+  [
+   "Working set",
+   "Futex",
+   "Priority inheritance",
+   "Clock algorithm"
+  ],
+  [
+   "Clock algorithm",
+   "DMA",
+   "Futex",
+   "Priority inheritance"
+  ],
+  [
+   "increase FIFO faults by adding frames",
+   "record filesystem changes for crash recovery",
+   "sleep until signaled while atomically releasing a mutex",
+   "invalidate cached mappings on other processors"
+  ],
+  [
+   "Demand paging",
+   "Banker algorithm",
+   "Futex",
+   "Orphan process"
+  ],
+  [
+   "TLB shootdown",
+   "Zombie process",
+   "NUMA affinity",
+   "Clock algorithm"
+  ],
+  [
+   "transfer device data without CPU copying each word",
+   "keep tasks near local memory banks",
+   "invalidate cached mappings on other processors",
+   "block a Linux thread on a contended userspace word"
+  ],
+  [
+   "Spinlock",
+   "Journaling",
+   "Orphan process",
+   "Working set"
+  ],
+  [
+   "Futex",
+   "Clock algorithm",
+   "Orphan process",
+   "Journaling"
+  ],
+  [
+   "sleep until signaled while atomically releasing a mutex",
+   "approximate LRU using reference bits",
+   "estimate pages active in a recent interval",
+   "invalidate cached mappings on other processors"
+  ],
+  [
+   "NUMA affinity",
+   "Futex",
+   "Working set",
+   "Clock algorithm"
+  ],
+  [
+   "Zombie process",
+   "Demand paging",
+   "Futex",
+   "Journaling"
+  ],
+  [
+   "survive a parent that exits first",
+   "increase FIFO faults by adding frames",
+   "load a page only upon access",
+   "approximate LRU using reference bits"
+  ],
+  [
+   "Journaling",
+   "Spinlock",
+   "NUMA affinity",
+   "Futex"
+  ]
+ ],
+ [
+  [
+   "DNS",
+   "SMTP",
+   "FTP"
+  ],
+  [
+   "32"
+  ],
+  [
+   "TCP",
+   "UDP",
+   "IP"
+  ],
+  [
+   "DHCP",
+   "ICMP",
+   "BGP",
+   "NTP"
+  ],
+  [
+   "Default gateway",
+   "MTU",
+   "Subnet mask",
+   "Ethernet switch"
+  ],
+  [
+   "Ethernet switch",
+   "Loopback",
+   "VLAN",
+   "MTU"
+  ],
+  [
+   "SMTP",
+   "OSPF",
+   "DHCP",
+   "NTP"
+  ],
+  [
+   "Subnet mask",
+   "TTL",
+   "Port number",
+   "VLAN"
+  ],
+  [
+   "UDP",
+   "HTTP",
+   "NTP",
+   "BGP"
+  ],
+  [
+   "Router",
+   "NAT",
+   "Repeater",
+   "Subnet mask"
+  ],
+  [
+   "LAN",
+   "802.1Q",
+   "Slow start",
+   "Multicast"
+  ],
+  [
+   "WAN",
+   "SACK",
+   "HTTPS",
+   "Bandwidth"
+  ],
+  [
+   "MAC address",
+   "IPv6 NDP",
+   "Path MTU discovery",
+   "LAN"
+  ],
+  [
+   "HTTPS",
+   "Longest prefix match",
+   "WAN",
+   "Bandwidth"
+  ],
+  [
+   "Bandwidth",
+   "LACP",
+   "CIDR",
+   "Path MTU discovery"
+  ],
+  [
+   "VLAN",
+   "Router",
+   "MTU",
+   "NAT"
+  ],
+  [
+   "MTU",
+   "Default gateway",
+   "Subnet mask",
+   "Router"
+  ],
+  [
+   "ICMP",
+   "SMTP",
+   "DHCP",
+   "ARP"
+  ],
+  [
+   "TTL",
+   "Repeater",
+   "NAT",
+   "Ethernet switch"
+  ],
+  [
+   "BGP",
+   "SMTP",
+   "ARP",
+   "UDP"
+  ],
+  [
+   "Repeater",
+   "TTL",
+   "Port number",
+   "Loopback"
+  ],
+  [
+   "ARP",
+   "NTP",
+   "ICMP",
+   "UDP"
+  ],
+  [
+   "NAT",
+   "TTL",
+   "Ethernet switch",
+   "MTU"
+  ],
+  [
+   "Loopback",
+   "VLAN",
+   "Router",
+   "TTL"
+  ],
+  [
+   "Port number",
+   "Default gateway",
+   "Repeater",
+   "Ethernet switch"
+  ],
+  [
+   "NTP",
+   "OSPF",
+   "IMAP",
+   "ARP"
+  ],
+  [
+   "HTTP",
+   "ICMP",
+   "NTP",
+   "IMAP"
+  ],
+  [
+   "SSH",
+   "HTTP",
+   "NTP",
+   "IMAP"
+  ],
+  [
+   "OSPF",
+   "IMAP",
+   "SSH",
+   "UDP"
+  ],
+  [
+   "IMAP",
+   "SSH",
+   "BGP",
+   "HTTP"
+  ],
+  [
+   "Longest prefix match",
+   "802.1Q",
+   "Multicast",
+   "CIDR"
+  ],
+  [
+   "represent address blocks using prefix lengths",
+   "avoid advertising a learned route back through its source interface",
+   "multiplex reliable streams over UDP",
+   "resend a missing TCP segment after duplicate acknowledgments"
+  ],
+  [
+   "STP",
+   "QUIC",
+   "Longest prefix match",
+   "Path MTU discovery"
+  ],
+  [
+   "802.1Q",
+   "LACP",
+   "SACK",
+   "Anycast"
+  ],
+  [
+   "negotiate aggregated links",
+   "multiplex reliable streams over UDP",
+   "carry VLAN tags in Ethernet frames",
+   "determine the largest unfragmented packet along a route"
+  ],
+  [
+   "SACK",
+   "Longest prefix match",
+   "Slow start",
+   "Receive window"
+  ],
+  [
+   "Slow start",
+   "STP",
+   "QUIC",
+   "802.1Q"
+  ],
+  [
+   "resend a missing TCP segment after duplicate acknowledgments",
+   "carry VLAN tags in Ethernet frames",
+   "resolve neighbor link addresses using ICMPv6",
+   "choose the most specific matching route"
+  ],
+  [
+   "Receive window",
+   "SACK",
+   "Split horizon",
+   "Anycast"
+  ],
+  [
+   "Path MTU discovery",
+   "CIDR",
+   "QUIC",
+   "Slow start"
+  ],
+  [
+   "route a shared address to a nearby service instance",
+   "negotiate aggregated links",
+   "multiplex reliable streams over UDP",
+   "represent address blocks using prefix lengths"
+  ],
+  [
+   "Multicast",
+   "Split horizon",
+   "Longest prefix match",
+   "QUIC"
+  ],
+  [
+   "IPv6 NDP",
+   "Path MTU discovery",
+   "802.1Q",
+   "Longest prefix match"
+  ],
+  [
+   "multiplex reliable streams over UDP",
+   "prevent loops among bridged Ethernet links",
+   "carry VLAN tags in Ethernet frames",
+   "deliver packets to a subscribed group"
+  ],
+  [
+   "Split horizon",
+   "Anycast",
+   "STP",
+   "Slow start"
+  ]
+ ]
+]

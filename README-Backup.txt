@@ -1,0 +1,1 @@
+Current project source snapshot. Deploy frontend folder contents to Netlify; backend to GitHub/Render. Database migration is for existing interviews table. Configure environment secrets separately. This is not a live database export. Future phases 6-8 are not included. Live repository parity and backend compilation have not been independently verified.

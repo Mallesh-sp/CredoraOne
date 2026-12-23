@@ -1,0 +1,13 @@
+**
+!pom.xml
+!src/main/java/**
+!src/test/**
+!src/main/resources/application.properties
+!src/main/resources/validate-render.sql
+!src/main/resources/assessment-key.json
+!src/main/resources/fonts/**
+!src/main/resources/static/swagger-ui/**
+!src/main/resources/static/openapi.json
+!src/main/resources/static/DMSans_400Regular.ttf
+!src/main/resources/static/DMSans_700Bold.ttf
+!src/main/resources/static/OFL.txt

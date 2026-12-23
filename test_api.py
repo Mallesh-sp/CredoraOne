@@ -48,9 +48,8 @@ r.request("POST","results",{},403)
 r.request("DELETE","results",expected=403)
 assert isinstance(a.request("GET","tools/status")["geminiConfigured"],bool)
 r.request("GET","tools/status",expected=403)
-for op in ["run","viva","resume"]:
+for op in ["viva","resume"]:
     r.request("POST","tools/"+op,{"x":1},403)
-a.request("POST","tools/run",dict(language="invalid",source="test",stdin=""),400)
 a.request("POST","tools/viva",dict(repository="invalid",language="Java",description="",files=[]),400)
 a.request("POST","tools/resume",dict(role="Java",text=""),400)
 print("PASS tools role and input validation")
@@ -67,7 +66,7 @@ a.request("POST","passports",expected=422)
 a.request("POST","results",attempt("assessment",0,[True]*3),400)
 r.request("GET","passports",expected=403)
 from pathlib import Path
-bank=json.loads((Path(__file__).parent/'src/main/resources/assessment-key.json').read_text())
+bank=json.loads((Path(__file__).parent/'backend/src/main/resources/assessment-key.json').read_text())
 def correct(i):return [options[0] for options in bank[i]]
 levels=['Beginner','Intermediate','Advanced']
 def stage(i,k):

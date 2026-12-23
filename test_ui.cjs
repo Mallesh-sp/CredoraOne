@@ -33,13 +33,10 @@ async function open(){
  w.document.querySelector('#visible').checked=true;
  w.document.querySelector('#panel .primary').click();
  await wait(()=>!w.document.querySelector('dialog').open);
- w.go(10);assert.match(w.document.querySelector('#sourceCode').value,/class Main/);
- w.document.querySelector('#runLanguage').value='python';
- w.document.querySelector('#runLanguage').dispatchEvent(new w.Event('change'));
- assert.match(w.document.querySelector('#sourceCode').value,/print/);
+ w.go(10);assert.equal(w.document.querySelector(".embeddedCompiler iframe").src,"https://onecompiler.com/embed/java?theme=dark");
  w.resume();await wait(()=>w.document.querySelector('#aiState').textContent||!w.document.querySelector('#geminiButton').disabled);
  w.viva();await wait(()=>w.document.querySelector('#aiState').textContent||!w.document.querySelector('#geminiButton').disabled);
- console.log("PASS Java and Python editor, Gemini availability and practice UI");
+ console.log("PASS OneCompiler embed, Gemini availability and practice UI");
  w.go(1); assert.equal(w.document.querySelectorAll(".course").length,24); w.pin(7);
  w.quiz(0);
  assert.equal(w.document.querySelectorAll('.stageRow:disabled').length,2);

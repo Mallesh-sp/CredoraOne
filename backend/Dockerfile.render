@@ -1,0 +1,17 @@
+FROM maven:3.9-eclipse-temurin-21 AS build
+WORKDIR /project
+COPY pom.xml .
+COPY src/main/java/ src/main/java/
+COPY src/test/ src/test/
+COPY src/main/resources/application.properties src/main/resources/validate-render.sql src/main/resources/assessment-key.json src/main/resources/
+COPY src/main/resources/fonts/ src/main/resources/fonts/
+COPY src/main/resources/static/swagger-ui/ src/main/resources/static/swagger-ui/
+COPY src/main/resources/static/openapi.json src/main/resources/static/DMSans_400Regular.ttf src/main/resources/static/DMSans_700Bold.ttf src/main/resources/static/OFL.txt src/main/resources/static/
+RUN mvn -B -ntp clean package
+
+FROM eclipse-temurin:21-jre
+WORKDIR /app
+COPY --from=build /project/target/credora-*.jar /app/app.jar
+ENV SPRING_PROFILES_ACTIVE=render BIND_ADDRESS=0.0.0.0
+USER 10001
+ENTRYPOINT ["sh","-ec","test -n \"$JWT_SECRET\" && test -n \"$PASSPORT_SECRET\" && test -n \"$DB_HOST\" && test -n \"$DB_USER\" && test -n \"$DB_PASSWORD\" && test -n \"$FRONTEND_ORIGIN\" || { echo 'Missing required backend environment variables' >&2; exit 1; }; export PUBLIC_BASE_URL=\"$FRONTEND_ORIGIN\"; exec java -Xms48m -Xmx224m -XX:+UseSerialGC -XX:MaxDirectMemorySize=32m -XX:ReservedCodeCacheSize=48m -Xss512k -XX:+ExitOnOutOfMemoryError -jar app.jar"]
